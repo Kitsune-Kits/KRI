@@ -2,9 +2,13 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# Install uv and sync dependencies
+# Install uv
 RUN pip install uv
-COPY pyproject.toml .
+
+# Copy lock file and pyproject
+COPY uv.lock pyproject.toml ./
+
+# Sync dependencies
 RUN uv sync --frozen
 
 # Copy agent code
