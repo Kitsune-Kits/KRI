@@ -2,12 +2,13 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# Install uv and the agent
-RUN pip install uv && \
-    uv pip install mistralai-agents
+# Install uv and sync dependencies
+RUN pip install uv
+COPY pyproject.toml .
+RUN uv sync --frozen
 
-# Copy files
-COPY pyproject.toml main.py ./
+# Copy agent code
+COPY main.py .
 
 # Run the agent
-ENTRYPOINT ["agents", "serve", "--name", "coco-sensei"]
+ENTRYPOINT ["uv", "run", "agents", "serve", "--name", "coco-sensei", "--send-config"]
