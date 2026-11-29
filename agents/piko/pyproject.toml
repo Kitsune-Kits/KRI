@@ -1,0 +1,5 @@
+[project]
+name = "piko"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["mistralai-agents>=1.1.2,<1.2"]
