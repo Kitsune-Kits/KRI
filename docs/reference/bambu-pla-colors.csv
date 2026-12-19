@@ -1,0 +1,79 @@
+Family,Line,Color,Hex,H_deg,S_pct,V_pct
+Red & Rose,Silk+,Candy Red,#D02727,0.0,81,82
+Red & Rose,Matte,Scarlet Red,#DE4343,0.0,70,87
+Red & Rose,Silk+,Rose Gold,#BA9594,1.6,20,73
+Red & Rose,Silk+,Pink,#F7ADA6,5.2,33,97
+Red & Rose,Basic,Red,#C12E1F,5.6,84,76
+Red & Rose,Basic,Maroon Red,#9D2235,350.7,78,62
+Red & Rose,Translucent,Red,#B50011,354.4,100,71
+Red & Rose,Matte,Dark Red,#BB3D43,357.1,67,73
+Orange & Brown,Basic,Brown,#9D432C,12.2,72,62
+Orange & Brown,Matte,Terracotta,#B15533,16.2,71,69
+Orange & Brown,Translucent,Orange,#F74E02,18.6,99,97
+Orange & Brown,Basic,Beige,#F7E6DE,19.2,10,97
+Orange & Brown,Matte,Mandarin Orange,#F99963,21.6,60,98
+Orange & Brown,Matte,Latte Brown,#D3B7A7,21.8,21,83
+Orange & Brown,Matte,Dark Chocolate,#4D3324,22.0,53,30
+Orange & Brown,Basic,Orange,#FF6A13,22.1,93,100
+Orange & Brown,Matte,Dark Brown,#7D6556,23.1,31,49
+Orange & Brown,Silk+,Champagne,#F3CFB2,26.8,27,95
+Orange & Brown,Basic,Cocoa Brown,#6F5034,28.5,53,44
+Orange & Brown,Matte,Caramel,#AE835B,28.9,48,68
+Orange & Brown,Basic,Pumpkin Orange,#FF9016,31.4,91,100
+Orange & Brown,Silk+,Gold,#F4A925,38.3,85,96
+Orange & Brown,Translucent,Mellow Yellow,#F5DBAB,38.9,30,96
+Orange & Brown,Basic,Gold,#E4BD68,41.1,54,89
+Orange & Brown,Matte,Desert Tan,#E8DBB7,44.1,21,91
+Orange & Brown,Matte,Bone White,#CBC6B8,44.2,9,80
+Yellow & Gold,Basic,Sunflower Yellow,#FEC600,46.8,100,100
+Yellow & Gold,Matte,Lemon Yellow,#F7D959,48.6,64,97
+Yellow & Gold,Basic,Bronze,#847D48,53.0,45,52
+Yellow & Gold,Basic,Yellow,#F4EE2A,58.2,83,96
+Green,Basic,Bright Green,#BECF00,64.9,100,81
+Green,Matte,Dark Green,#68724D,76.2,32,45
+Green,Matte,Apple Green,#C2E189,81.1,39,88
+Green,Basic,Mistletoe Green,#3F8E43,123.0,56,56
+Green,Silk+,Candy Green,#018814,128.4,99,53
+Green,Matte,Grass Green,#61C680,138.4,51,78
+Green,Translucent,Light Jade,#96D8AF,142.7,31,85
+Green,Basic,Bambu Green,#00AE42,142.8,100,68
+Green,Silk+,Mint,#96DCB9,150.0,32,86
+Teal & Cyan,Translucent,Teal,#009FA1,180.7,100,63
+Teal & Cyan,Basic,Turquoise,#00B1B7,182.0,100,72
+Teal & Cyan,Matte,Ice Blue,#A3D8E1,188.7,28,88
+Blue,Matte,Sky Blue,#56B7E6,199.6,63,90
+Blue,Silk+,Blue,#008BDA,201.7,100,85
+Blue,Matte,Marine Blue,#0078BF,202.3,100,75
+Blue,Basic,Cyan,#0086D6,202.4,100,84
+Blue,Matte,Dark Blue,#042F56,208.5,95,34
+Blue,Basic,Cobalt Blue,#0056B8,212.0,100,72
+Blue,Silk+,Baby Blue,#A8C6EE,214.3,29,93
+Blue,Translucent,Ice Blue,#B8CDE9,214.3,21,91
+Blue,Translucent,Blue,#0047BB,217.2,100,73
+Blue,Basic,Blue Grey,#5B6579,220.0,25,47
+Blue,Basic,Blue,#0A2989,225.4,93,54
+Purple,Basic,Purple,#5E43B7,254.0,63,72
+Purple,Silk+,Purple,#8671CB,254.0,44,80
+Purple,Translucent,Lavender,#B8ACD6,257.1,20,84
+Purple,Matte,Lilac Purple,#AE96D4,263.2,29,83
+Purple,Basic,Indigo Purple,#482960,273.8,57,38
+Purple,Translucent,Purple,#8344B0,275.0,61,69
+Pink & Magenta,Basic,Magenta,#EC008C,324.4,100,93
+Pink & Magenta,Matte,Sakura Pink,#E8AFCF,326.3,25,91
+Pink & Magenta,Matte,Plum,#950051,327.4,100,58
+Pink & Magenta,Translucent,Cherry Pink,#F5B6CD,338.1,26,96
+Pink & Magenta,Basic,Hot Pink,#F5547C,345.1,66,96
+Pink & Magenta,Basic,Pink,#F55A74,349.9,63,96
+Neutrals,Basic,Jade White,#FFFFFF,,0,100
+Neutrals,Matte,Ivory White,#FFFFFF,,0,100
+Neutrals,Silk+,White,#FFFFFF,,0,100
+Neutrals,Basic,Light Gray,#D1D3D5,,2,84
+Neutrals,Silk+,Silver,#C8C8C8,,0,78
+Neutrals,Basic,Silver,#A6A9AA,,2,67
+Neutrals,Matte,Ash Gray,#9B9EA0,,3,63
+Neutrals,Basic,Gray,#8E9089,,5,56
+Neutrals,Matte,Nardo Gray,#757575,,0,46
+Neutrals,Silk+,Titan Gray,#5F6367,,8,40
+Neutrals,Basic,Dark Gray,#545454,,0,33
+Neutrals,Basic,Black,#000000,,0,0
+Neutrals,Matte,Charcoal,#000000,,0,0
