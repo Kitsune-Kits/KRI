@@ -29,6 +29,7 @@ not from memory of this table.
 
 ## Current initiatives
 
+- **Workshop setup record (Dec 20):** the workshop config lives in `docs/reference/` as a three-reading twin — [MD](docs/reference/workshop-setup.md), [CSV](docs/reference/workshop-setup.csv), [JSON agent database](docs/reference/workshop-setup.json) — on branch `coco/workshop-setup-record`; PR pending the Architect's word.
 - **Hub documentation pass (Nov 19):** the hub's paper is dressed —
   `docs/README.md` (the documentation map) added; the front-door README
   caught up (Shell retirement facts, Lantern Vigil + MomoCon debut rows,

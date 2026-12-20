@@ -51,6 +51,7 @@ never copies). Dates are written in plain text on every surface.
 | [`infra/`](infra) | [CI-RUNNERS.md](infra/CI-RUNNERS.md) — the self-hosted GitLab group runner runbook (mirror era; the archive review decides its successor posture) |
 | [`lessons/`](lessons) | [hardware-bringup.md](lessons/hardware-bringup.md) — bench lessons that generalize across repos |
 | [`reference/`](reference) | [bambu-pla-colors.md](reference/bambu-pla-colors.md) — Bambu PLA colors by HSV hue · [CSV](reference/bambu-pla-colors.csv) click-to-sort · [JSON](reference/bambu-pla-colors.json) agent database ([schema & queries](reference/README.md)) |
+| [`reference/`](reference) | [workshop-setup.md](reference/workshop-setup.md) — KRI fabrication workshop record (Workshop Config v2.4): machines, nozzles, AMS, BaBo towers, Silo sample library · [CSV twin](reference/workshop-setup.csv) for click-to-sort · [JSON](reference/workshop-setup.json) agent database |
 | `WORKSPACE-INFRA-PROPOSAL.md` | Piko's GitLab Workspaces proposal — draft, awaiting the Architect's word; GitLab-era posture |
 
 ### ADR convention
