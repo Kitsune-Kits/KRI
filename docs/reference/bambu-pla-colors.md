@@ -6,7 +6,7 @@
 
 **How to read it on GitHub:** rows are sorted by HSV hue (H, 0–360°) inside each family. Click a family name to collapse or open it — the groups behave like Finder groups. Browser find (Ctrl/Cmd-F) locates any color name or hex.
 
-**Click-to-sort twin:** [bambu-pla-colors.csv](bambu-pla-colors.csv) carries the same 78 rows and renders on GitHub as a sortable, searchable table — click any column header, or sort by Family to regroup. Both files are generated from the same four source tables; when one changes, the other changes with it.
+**Machine-readable twins:** [bambu-pla-colors.csv](bambu-pla-colors.csv) renders as a sortable, searchable table on GitHub (click any column header), and [bambu-pla-colors.json](bambu-pla-colors.json) is the agent-readable database — schema and query examples in [the shelf README](README.md). All three files are generated from the same four source tables; when one changes, the others change with it.
 
 **Neutrals:** colors with saturation ≤ 8% (whites, grays, blacks) carry no meaningful hue; they sit in their own family at the end, lightest to darkest.
 
