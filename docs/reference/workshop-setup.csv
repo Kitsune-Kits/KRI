@@ -1,0 +1,53 @@
+Section,Item,Attribute,Value,Notes
+Machine,H2C,Role,flagship,IDEX + Vortek 6-hotend rack; enclosed; ~65 °C chamber; up to 350 °C
+Machine,H2C,Status,active,
+Machine,X2D fleet,Role,fleet,dual-nozzle mechanical switching; support removal + low-waste multicolor
+Machine,X2D fleet,Status,incoming,delivery pending
+Nozzle,Left head,Nozzle,0.4 mm tungsten carbide,dedicated support interface (HIPS/PVA) — The Immortal
+Nozzle,Vortek slots 1-3,Nozzle,0.6 mm HF hardened steel,"Structural ASA, PC-FR + PETG prototyping duty; three identical nozzles"
+Nozzle,Vortek slot 4,Nozzle,0.8 mm HF copper,Transparent PC (optics / halos)
+Nozzle,Vortek slot 5,Nozzle,0.4 mm std hardened steel,High-res text engraving
+Nozzle,Vortek slot 6,Nozzle,0.2 mm std induction,Ultra-fine detail work
+Nozzle,All,Warning,no mixed sizes per job,0.2 mm sole active nozzle for detail sessions; watch for Bambu OTA
+Nozzle,All,Warning,TPU incompatibility,never pair Bambu Grey TPU with the 0.2 mm nozzle
+AMS,AMS 2 Drafting,Contents,PETG Matte Gray #7F7E83 ×2; PETG Basic Orange 30301 #FF671F ×1; PETG Matte Lime 35500 #C0DF16 ×1,Gray default; Orange working-mark; Lime electronics-marker
+AMS,AMS 2 Drafting,Status,split proposed,pending the Architect's word
+AMS,AMS 2 Production,Contents,ASA Black; ASA White; Aero ASA White; Transparent PC,opaque = paint + sealant; light-transmitting = correct filament colour
+AMS,AMS HT 1 Engineering,Contents,PC Natural; PA6-CF; PA6 unfilled precolored; Bambu Grey TPU (slot 4),re-slot proposed — pending the Architect's word
+AMS,AMS HT 2 Support-PLA,Contents,Bambu Support for PLA ×4,
+AMS,AMS HT 3 Support-ABS,Contents,Bambu Support for ABS/ASA ×4,
+AMS,AMS HT 4 Support-PA,Contents,Bambu Support for PA ×4,
+AMS,HT stack,Note,external AC power cable required,4-in-1 PTFE Adapter II required; max 8× — current 4× within limit
+Tower,Engine,Role,machine tower (H2C riser),custom modul — geometry gate invoked; measurement never memory
+Tower,Tatara,Role,3D printing tower,plate modul + drawers; build plates + plate-handling tools
+Tower,Silo,Role,AMS tower,stackers · sample library · AMS duty drawers · dry-box
+Tower,Surgeon,Role,cutting tower,"plate modul + blades, mats, weeding / vinyl tools"
+Tower,Photon,Role,laser tower,"plate modul + 40 W / 10 W modules, interlock, eyewear, lens care"
+Tower,Armory,Status,homeless — mobile proposal,BaBo transport box; pending the Architect's word
+Sample library,Silo,Position,directly below the stackers,ratified v2.3; hardware revised v2.4 (2026-11-14)
+Sample library,PLA,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,PETG,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,ABS,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,ASA,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,PC,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,PA,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,TPU,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,PET,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,PVA,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,Support,Module,mono 30,one family per module; family name on module face; overflow → mono 60
+Sample library,All,Height,~300 mm,10 mono 30 modules; quiet guides
+Sample library,All,Board,5×4 swatch board (20 slots),overflow family upgrades its own module to mono 60 — two board layers
+Consumables,Stock minimum,Status,proposed,one spare spool per colour in service; pending the Architect's word
+Consumables,Scarcity watch,Rule,order on sight,cycle-prone filaments — not on need
+Consumables,Bulk target,Rule,25% discount threshold,stable-stock orders
+Pending,1,Item,AMS 2 Drafting exact split — Gray ×2 + Orange ×1 + Lime ×1 proposed,pending the Architect's word
+Pending,2,Item,AMS HT 1 re-slot — PA12-CF → unfilled precolored PA6,pending the Architect's word
+Pending,3,Item,Spare-spool minimum doctrine (exact count per colour),pending the Architect's word
+Pending,4,Item,Finishing Station as the sixth zone,pending the Architect's word
+Pending,5,Item,Flat-head torx sourcing confirmation (before the standard is promised),pending the Architect's word
+Pending,6,Item,X2D fleet delivery timing,pending the Architect's word
+Pending,7,Item,PA6 precolored — exact colour + supplier selection from market stock,pending the Architect's word
+Pending,8,Item,Orange finish fork — PETG Basic Orange (30301) is glossier than PETG Matte Gray: accept the gloss stripe or hunt a matte orange third-party; the swatch decides,pending the Architect's word
+Pending,9,Item,Teal insert finish — Translucent Teal (glossy) confirmed; matte teal not verified; translucent edge-lit inserts proposed,pending the Architect's word
+Pending,10,Item,"Armory — mobile home proposal: BaBo transport box carrying the torx rail, flat-/button-head stock, heat-sets",pending the Architect's word
+Pending,11,Item,"H2C riser design (Engine) — geometry gate: scale drawing before any CAD; all dimensions from measurement, never memory",pending the Architect's word

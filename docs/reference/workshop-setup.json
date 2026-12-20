@@ -1,0 +1,283 @@
+{
+  "name": "workshop-setup",
+  "version": 1,
+  "updated": "2026-12-20",
+  "description": "Agent-readable database of the KRI fabrication workshop setup. Generated from Workshop Config v2.4 (effective 2026-11-14), ratified by the Architect's word. Maintained by KRI (Coco: records; Zaku: fabrication).",
+  "scope": "Machines, H2C nozzle loadout, AMS layout, BaBo storage towers, the Silo sample library, consumables doctrine, and the pending list. Project-specific procurement lives with project pages, not here.",
+  "source": {
+    "document": "Workshop Config",
+    "version": "2.4",
+    "effective": "2026-11-14",
+    "compiled": "2026-12-20",
+    "twins": [
+      "workshop-setup.md",
+      "workshop-setup.csv"
+    ]
+  },
+  "facility": "Kitsune Research Industries (Pocket Forge)",
+  "machines": [
+    {
+      "id": "h2c",
+      "name": "Bambu Lab H2C",
+      "role": "flagship",
+      "status": "active",
+      "details": "IDEX + Vortek 6-hotend rack; fully enclosed; ~65 °C actively heated chamber; Vortek swapping; up to 350 °C — engineering-material capable"
+    },
+    {
+      "id": "x2d-fleet",
+      "name": "Bambu X2D fleet",
+      "role": "fleet",
+      "status": "incoming — delivery pending",
+      "details": "dual-nozzle mechanical switching; support removal + low-waste multicolor"
+    }
+  ],
+  "nozzle_loadout": {
+    "left_head": {
+      "type": "fixed (standard hotend)",
+      "nozzle_mm": 0.4,
+      "material": "tungsten carbide",
+      "role": "dedicated support interface (HIPS/PVA)",
+      "nickname": "The Immortal"
+    },
+    "right_head": {
+      "type": "Vortek induction rack (6 slots)",
+      "slots": [
+        {
+          "slots": "1-3",
+          "nozzle_mm": 0.6,
+          "type": "HF hardened steel",
+          "count": 3,
+          "role": "Structural ASA, PC-FR — and PETG prototyping duty",
+          "note": "three identical nozzles enable single-job multi-material"
+        },
+        {
+          "slots": "4",
+          "nozzle_mm": 0.8,
+          "type": "HF copper",
+          "role": "Transparent PC (optics / halos)"
+        },
+        {
+          "slots": "5",
+          "nozzle_mm": 0.4,
+          "type": "std hardened steel",
+          "role": "High-res text engraving"
+        },
+        {
+          "slots": "6",
+          "nozzle_mm": 0.2,
+          "type": "std induction",
+          "role": "Ultra-fine detail work"
+        }
+      ]
+    },
+    "warnings": [
+      "Mixing nozzle sizes within the Vortek rack in a single job is not yet supported; the 0.2 mm must be the sole active nozzle for detail sessions (watch for Bambu OTA).",
+      "Never pair Bambu Grey TPU with the 0.2 mm nozzle.",
+      "Any job needing mixed sizes splits into separate sessions."
+    ]
+  },
+  "ams_layout": {
+    "drafting": {
+      "unit": "AMS 2 Drafting",
+      "contents": [
+        "PETG Matte Gray (#7F7E83) ×2",
+        "PETG Basic Orange 30301 (#FF671F) ×1",
+        "PETG Matte Lime 35500 (#C0DF16) ×1"
+      ],
+      "doctrine": "Gray default; Orange = highlight / working-mark (motion-study stripes + graduation rule); Lime = electronics-marker (bays, harness routing, connector zones)",
+      "status": "split ×2/×1/×1 proposed — pending the Architect's word"
+    },
+    "production": {
+      "unit": "AMS 2 Production",
+      "contents": [
+        "ASA Black",
+        "ASA White",
+        "Aero ASA White",
+        "Transparent PC"
+      ],
+      "doctrine": "Opaque parts: colour via paint + sealant. Light-transmitting parts (optics, halos, glowing blades): correct filament colour — paint blocks transmission."
+    },
+    "ht_stack": {
+      "note": "All AMS HT units require the external AC power cable for the drying function. 4-in-1 PTFE Adapter II required. Max supported 8× — current 4× within limit.",
+      "units": [
+        {
+          "unit": "AMS HT 1 Engineering",
+          "contents": [
+            "PC Natural",
+            "PA6-CF",
+            "PA6 unfilled, precolored",
+            "Bambu Grey TPU (slot 4)"
+          ],
+          "status": "re-slot proposed — pending the Architect's word",
+          "doctrine": "Nylon tier: finished gears + carrier/cam in unfilled precolored PA6; PA12-CF steps out to shelf stock; PA6-CF keeps structural duty; TPU stays slot 4 (never with the 0.2 mm); PA6 dried before every print and stored dry"
+        },
+        {
+          "unit": "AMS HT 2 Support-PLA",
+          "contents": [
+            "Bambu Support for PLA ×4"
+          ]
+        },
+        {
+          "unit": "AMS HT 3 Support-ABS",
+          "contents": [
+            "Bambu Support for ABS/ASA ×4"
+          ]
+        },
+        {
+          "unit": "AMS HT 4 Support-PA",
+          "contents": [
+            "Bambu Support for PA ×4"
+          ]
+        }
+      ],
+      "future_note": "When the X2D fleet lands, its second nozzle takes over support-removal duty for the fleet's own jobs; the HT support stack remains H2C territory."
+    }
+  },
+  "storage": {
+    "system": "BaBo (Willi 3D) — 5 towers",
+    "families": [
+      {
+        "name": "Original BaBo",
+        "grid": "8×7 grid of 30×30 mm units",
+        "note": "stand-alone units; single drawers/doors"
+      },
+      {
+        "name": "BaBo duo",
+        "grid": "8×4 grid per drawer",
+        "note": "AMS companion; double drawers; AMS Adapter Modul with optional LED; mono drawer moduls 30/60 with quiet guides — NOT cross-compatible with original"
+      }
+    ],
+    "catalogue": "drawer moduls 30/60/90 mm; 60 mm front-door modul; plate modul; Stacker (open tray, 7×7 inserts); Top Lid Modul; transport box with lid + clip; part-specific inserts; swatch-scale printable labels",
+    "assembly": "M3 countersunk screws — 120+ per full build; flat-head torx standard; every countersink seat machined post-print (seat-quality law)",
+    "insert_spec": "Translucent Teal body (Bambu PETG Translucent Teal) + White PETG words on top — two-material single-job print; teal bodies edge-lit capable",
+    "theme": {
+      "frames": "White ASA",
+      "handles": "Vermilion",
+      "inserts": "Teal + White"
+    },
+    "colour_semantics": {
+      "teal": "infrastructure",
+      "orange": "unfinished business (working-mark)",
+      "lime": "where the electronics live"
+    },
+    "towers": [
+      {
+        "id": "engine",
+        "name": "Engine — the H2C riser",
+        "status": "custom modul — the Architect designs it",
+        "role": "machine tower; what is universal to all three manufacturing modes",
+        "config": "BaBo-duo footprint compatible; top deck carries full machine footprint + mass margin; vibration-isolated machine feet; drawer detents; machine-universal tools & spares",
+        "gate": "Geometry gate invoked: no dimension enters the spec until machine footprint, drawer stack, and neighbour towers are drawn true to scale — all dims from measurement, never memory"
+      },
+      {
+        "id": "tatara",
+        "name": "Tatara — 3D printing tower",
+        "role": "houses build plates",
+        "config": "plate modul (bottom) + drawer moduls above; every print surface (textured PEI, smooth, cool) + plate-handling tools"
+      },
+      {
+        "id": "silo",
+        "name": "Silo — AMS tower",
+        "role": "AMS tools, spare parts, filament swatches",
+        "stack_top_to_bottom": [
+          "stackers (open 7×7 trays for at-hand work)",
+          "sample library — 10 mono 30 modules, one per polymer family",
+          "AMS tools & spares (PTFE, Adapter II spares, desiccant rotation, feeder bits) + filament-box dry storage"
+        ],
+        "note": "PA6 dry-box discipline lives here"
+      },
+      {
+        "id": "surgeon",
+        "name": "Surgeon — cutting tower",
+        "role": "houses the cutting plates",
+        "config": "plate modul + drawers for blades, mats, weeding / vinyl tools"
+      },
+      {
+        "id": "photon",
+        "name": "Photon — laser tower",
+        "role": "houses the laser plates",
+        "config": "plate modul + drawers: laser module storage (40 W / 10 W), interlock + eyewear kit, lens care"
+      }
+    ],
+    "armory": {
+      "status": "homeless — mobile proposal pending the Architect's word",
+      "proposal": "torx rail (T6–T25 + E-sockets), button-head + flat-head stock, brass heat-sets ride in the BaBo transport box with lid + clip — a mobile Armory"
+    }
+  },
+  "sample_library": {
+    "tower": "Silo",
+    "position": "directly below the stackers",
+    "granularity": "one mono 30 module per polymer family",
+    "families": [
+      "PLA",
+      "PETG",
+      "ABS",
+      "ASA",
+      "PC",
+      "PA",
+      "TPU",
+      "PET",
+      "PVA",
+      "Support"
+    ],
+    "modules": 10,
+    "height_mm": 300,
+    "guides": "quiet",
+    "labeling": "family name on the module face; swatch inserts + swatch-scale labels",
+    "overflow_rule": "a family that outgrows its 20-slot board (5×4) upgrades its own module to mono 60 — two board layers, one family per module at every height",
+    "roster_note": "Bambu roster ≈ 29 product lines researched live 2026-11-14; Support for PA discontinued — ABS/ASA serves as PA interface",
+    "ratification": "v2.3 (Architect's word, 2026-11-14); hardware revised v2.4 same day (mono 30 per family)"
+  },
+  "consumables": {
+    "stock_minimum": {
+      "status": "proposed — pending the Architect's word",
+      "rule": "one spare spool on the shelf for every colour in service",
+      "colours": [
+        "PETG Matte Gray",
+        "PETG Basic Orange (30301)",
+        "PETG Matte Lime",
+        "PETG Translucent Teal",
+        "White PETG (insert words)",
+        "ASA Black",
+        "ASA White",
+        "Aero ASA White",
+        "PC Natural",
+        "unfilled PA6"
+      ]
+    },
+    "rules": [
+      "Project-specific shopping lists live with their project's pages",
+      "Scarcity watch: cycle-prone filaments get ordered on sight, not on need",
+      "Bulk target: the 25% discount threshold for stable-stock orders"
+    ],
+    "open_procurement": [
+      "PETG Basic Orange spool (30301) — #FF671F, MSRP $19.99, RFID refill available; swatch against Matte Gray before the stripe standard is promised (Basic is glossier)",
+      "PETG Matte Lime spool — retained for electronics-marker duty",
+      "PETG Translucent Teal + White PETG spools — the BaBo insert stock (two-material insert prints)",
+      "Flat-head torx line (T10–T30) — sourcing confirmed before the standard is promised; BaBo assembly (M3 countersunk, 120+ per build) rides this line",
+      "Supplemental torx fastener order — only if the debut timeline requires it"
+    ]
+  },
+  "finishing_station": {
+    "status": "proposed sixth zone — pending the Architect's word",
+    "elements": [
+      "paint + sealant station (ventilated)",
+      "wet-sanding / surface work",
+      "anneal-then-ream discipline: all heat treatment before final reaming",
+      "metrology & seat tooling: piloted countersink tools, hand reamers, pin gauges, calipers; gear inspection (span / pin measurement)"
+    ]
+  },
+  "pending": [
+    "AMS 2 Drafting exact split — Gray ×2 + Orange ×1 + Lime ×1 proposed",
+    "AMS HT 1 re-slot — PA12-CF → unfilled precolored PA6",
+    "Spare-spool minimum doctrine (exact count per colour)",
+    "Finishing Station as the sixth zone",
+    "Flat-head torx sourcing confirmation (before the standard is promised)",
+    "X2D fleet delivery timing",
+    "PA6 precolored — exact colour + supplier selection from market stock",
+    "Orange finish fork — PETG Basic Orange (30301) is glossier than PETG Matte Gray: accept the gloss stripe or hunt a matte orange third-party; the swatch decides",
+    "Teal insert finish — Translucent Teal (glossy) confirmed; matte teal not verified; translucent edge-lit inserts proposed",
+    "Armory — mobile home proposal: BaBo transport box carrying the torx rail, flat-/button-head stock, heat-sets",
+    "H2C riser design (Engine) — geometry gate: scale drawing before any CAD; all dimensions from measurement, never memory"
+  ]
+}
