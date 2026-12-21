@@ -1,6 +1,6 @@
 # ADR-0022: KRI foundation retention and foundational tenets
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-21
 - **Persona:** 🦊 Coco Sensei (lead)
 - **Scope:** org-wide

@@ -29,11 +29,11 @@ not from memory of this table.
 
 ## Current initiatives
 
-- **Foundation retention (Dec 21):** Forward motion and Joy are added to
+- **Foundation retention (Dec 21):** Forward motion and Joy are retained in
   `ORG-CONTEXT.md`; [ADR-0022](docs/decisions/0022-foundation-retention.md)
-  proposes that every KRI foundational addition be retained in this repo
-  through PR/ADR review. On `coco/foundation-retention`; merge pending the
-  Architect's word.
+  is Accepted. Every KRI foundational addition must be retained in this repo
+  through PR/ADR review in the same work session. PR #24 squash-merged as
+  `f7ac5a879e9db84ddd5bde99916311c00add2080`; this status record is complete.
 
 - **Workshop setup record (Dec 20):** the workshop config lives in `docs/reference/` as a three-reading twin — [MD](docs/reference/workshop-setup.md), [CSV](docs/reference/workshop-setup.csv), [JSON agent database](docs/reference/workshop-setup.json) — on branch `coco/workshop-setup-record`; PR pending the Architect's word.
 - **Hub documentation pass (Nov 19):** the hub's paper is dressed —
