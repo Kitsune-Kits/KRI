@@ -1,6 +1,6 @@
 # PROJECT-STATUS — KRI (org context hub)
 
-> **Last updated:** 2026-11-19 (Hub documentation pass — documentation map added, README refreshed, ledger caught up; previous: 2026-11-07 Pocket Forge agents) · **Maintained by:** KRI (Kitsune Research Industries)
+> **Last updated:** 2026-12-21 (Foundation tenets and repo retention rule; previous: 2026-11-19 Hub documentation pass) · **Maintained by:** KRI (Kitsune Research Industries)
 > **Read this first when starting a new chat** — org-wide state lives here.
 
 ## Overview
@@ -28,6 +28,12 @@ not from memory of this table.
 | [Study-First-Light](https://github.com/Kitsune-Kits/Study-First-Light) | Study 001a | S1 foundation done; S2 KMOD outline merged |
 
 ## Current initiatives
+
+- **Foundation retention (Dec 21):** Forward motion and Joy are added to
+  `ORG-CONTEXT.md`; [ADR-0022](docs/decisions/0022-foundation-retention.md)
+  proposes that every KRI foundational addition be retained in this repo
+  through PR/ADR review. On `coco/foundation-retention`; merge pending the
+  Architect's word.
 
 - **Workshop setup record (Dec 20):** the workshop config lives in `docs/reference/` as a three-reading twin — [MD](docs/reference/workshop-setup.md), [CSV](docs/reference/workshop-setup.csv), [JSON agent database](docs/reference/workshop-setup.json) — on branch `coco/workshop-setup-record`; PR pending the Architect's word.
 - **Hub documentation pass (Nov 19):** the hub's paper is dressed —

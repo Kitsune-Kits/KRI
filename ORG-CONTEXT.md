@@ -37,6 +37,20 @@ How we decide *what* we do, *how* we do it, and *why*:
   Vessel. Saying no to a thousand things is how the right things get done.
 - **Few documents, each excellent.** Prefer one canonical source (this
   repo) over copies. When something is shared, it lives here.
+- **Forward motion.** We do not preserve an existing standard merely
+  because it has always been the standard. We ask what can be, not only
+  what is, and move toward that future even when it requires replacing an
+  inherited standard.
+- **Joy.** We do not put practicality and functionality above aesthetics
+  and enjoyment. We make products to be enjoyed, not merely accepted; a
+  more practical or capable option is not automatically the better choice
+  when another inspires more joy.
+- **Foundation retention.** Every addition to KRI's foundational doctrine
+  is also added to this repo for retention in the same work session, through
+  the normal PR and ADR workflow. Working notes and the Design Bible may
+  draft it, but the repo is the retained record; a Knowledge-only edit is
+  not a completed foundation addition. See
+  [ADR-0022](docs/decisions/0022-foundation-retention.md).
 
 ## Glossary
 
