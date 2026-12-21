@@ -75,6 +75,12 @@ spanning more than a handful of steps:
 - Architectural decisions are recorded as ADRs in
   [docs/decisions/](docs/decisions/) — accepted ADRs are immutable;
   supersede rather than edit.
+- **KRI foundation retention:** every addition to foundational doctrine,
+  including Design Bible foundations and philosophy tenets, must also be
+  retained in this repo in the same work session, in the relevant canonical
+  document or a new ADR, via PR. The Design Bible and Knowledge are working
+  drafts, not the retention copy. See
+  [ADR-0022](docs/decisions/0022-foundation-retention.md).
 - Shared CI lives in [.github/workflows/](.github/workflows/) —
   `agents-guard.yml` is a reusable workflow that repos call from their own
   GitHub Actions CI (the ADR-0006 hub pattern in homecoming form, ADR-0007).
