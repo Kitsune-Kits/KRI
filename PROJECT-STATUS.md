@@ -1,6 +1,6 @@
-> **Last updated:** 2026-12-21 (Foundation tenets and repo retention rule; previous: 2026-11-19 Hub documentation pass) · **Maintained by:** KRI (Kitsune Research Industries)
+# PROJECT-STATUS — KRI (org context hub)
 
-> **Last updated:** 2026-11-19 (Hub documentation pass — documentation map added, README refreshed, ledger caught up; previous: 2026-11-07 Pocket Forge agents) · **Maintained by:** KRI (Kitsune Research Industries)
+> **Last updated:** 2026-12-21 (Foundation tenets and repo retention rule; previous: 2026-11-19 Hub documentation pass) · **Maintained by:** KRI (Kitsune Research Industries)
 > **Read this first when starting a new chat** — org-wide state lives here.
 
 ## Overview
