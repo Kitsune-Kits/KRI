@@ -35,9 +35,15 @@ not from memory of this table.
   Kitsune Modern light/dark surfaces with guide/path/live/archive callouts,
   visible focus, and reduced-motion/transparency behavior. VAULT.md and
   ORGANIZATION-SYSTEM.md now record the component vocabulary and local folder
-  map. **Open:** full active-link and file-format audit, Mac/iPad Reading View
-  and Live Preview checks, and draft PR review; merge pending the Architect's
-  word. **Next separate passes:** Piko-led firmware reading and Zaku-led CAD
+  map. **Verified on the Step 1 branch:** 216/216 audited link occurrences
+  resolved (155 wiki, 12 Canvas, 49 local Markdown) across all eight repos;
+  Canvas JSON, CSS structure, Mermaid fences, archive preservation, 19
+  text/link contrast pairs, and commit attribution checks passed. The embedded
+  Canvas is documented as a preview, with full-size navigation made explicit.
+  **Open:** Mac/iPad Reading View and Live Preview, keyboard focus, dark
+  appearance, reduced motion and transparency, mobile layout, and draft PR
+  review; merge pending the Architect's word. **Next separate passes:**
+  Piko-led firmware reading and Zaku-led CAD
   reading, one repo at a time; Dataview only after task-name and stale-reference
   cleanup; custom HTML/JS only for a demonstrated need. No firmware or CAD
   source files changed in Step 1.
