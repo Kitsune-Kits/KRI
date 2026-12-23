@@ -39,7 +39,7 @@
     {
       "id": "text-welcome",
       "type": "text",
-      "text": "# Forge Map\nA reading room, not a second status ledger.\n\n[[kri/notes/Home|Home]] · [[kri/notes/Forge Notes|All guides and rooms]]\n\nSelect a room card. Labelled edges explain the relationships; every room also has a plain linked list on Home.",
+      "text": "# Forge Map\nA reading room, not a second status ledger.\n\n[[kri/notes/Home|Home]] · [[kri/notes/Forge Notes|All guides and rooms]]\n\nOpen a room from its card in the full-size map. Labelled edges explain the relationships; every room also has a plain linked list on Home.",
       "x": 80,
       "y": 80,
       "width": 400,

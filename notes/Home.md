@@ -21,14 +21,16 @@ aliases: [Vault Home, KRI Home]
 > 3. Read the repo’s AGENTS.md before changing anything.
 
 > [!path]- I want the visual overview
-> Open the [[kri/notes/Forge Map.canvas|Forge Map full size]]. Select any room card to enter it. The labelled edges explain shared doctrine, the Kogane build-time pull, shared Soul patterns, and kitsunebiOS retirement.
+> Use the Forge Map for the visual overview. Its labelled edges explain shared doctrine, the Kogane build-time pull, shared Soul patterns, and kitsunebiOS retirement.
 
 ## The Forge Map
+
+**[[kri/notes/Forge Map.canvas|Open the Forge Map full size]]** to navigate the room cards and labelled edges.
 
 ![[kri/notes/Forge Map.canvas]]
 
 > [!tip] Navigate without getting lost
-> Select a card to open its room. Use Zoom to fit, Shift+1 on a keyboard, if the map opens off-center. On iPad, open the map full size when the embedded view feels cramped. Every destination also appears as a plain link below.
+> The embedded view is a preview. Open the map full size to use its cards. Use Zoom to fit, Shift+1 on a keyboard, if the map opens off-center. On iPad, the full-size map gives the cards more room. Every destination also appears in the plain list.
 
 ## Every room, as a plain list
 

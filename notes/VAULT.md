@@ -55,7 +55,7 @@ Do not rename a clone casually. If a folder changes, update every affected wiki-
 
 ### Interaction vocabulary
 
-- **Canvas cards and edges:** select a room card to open it; read edge labels for doctrine, build-time, shared-Soul, and retirement relationships; use Zoom to fit when needed.
+- **Canvas cards and edges:** open a room from its card in the full-size map; read edge labels for doctrine, build-time, shared-Soul, and retirement relationships; use Zoom to fit when needed.
 - **Collapsible path callouts:** choose a reading path without front-loading every route.
 - **Wiki-links, backlinks, and bookmarks:** move between orientation and live repo documents while keeping a trail back.
 - **Mermaid:** the Start Here guide carries a small organization diagram.
