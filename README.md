@@ -31,7 +31,7 @@ attribution, org context, the brand canon, and the repo index.
 | `STUDIES.md` | Index of Studies — the tier canon (ADR-0005) |
 | `Forge Tasks.md` | The task layer — Git-canonical Now / Next / Someday; Task Hub reads it, never owns it |
 | `docs/` | Documentation map ([docs/README.md](docs/README.md)) — the decision log (ADRs), infra runbooks, lessons, proposals |
-| `notes/` | Obsidian vault layer over the repos — the three laws live in [VAULT.md](notes/VAULT.md); front door [Home.md](notes/Home.md), org digest [Forge Notes.md](notes/Forge%20Notes.md), Kitsune Modern theme |
+| `notes/` | Obsidian reading room over the repos: doctrine in [VAULT.md](notes/VAULT.md), front door [Home.md](notes/Home.md), clickable [Forge Map](notes/Forge%20Map.canvas), guided [rooms](notes/rooms) and [reading paths](notes/guides), dated archive, Kitsune Modern theme |
 | `pocket-forge/` | The ensemble as Managed Agents — the four spirits as a deployable scaffold; keeps its own `README.md` and `PROJECT-STATUS.md` |
 | `bench-triage/` | Bench session triage tool |
 | `tools/` | Forge tooling — git identity, persona router, Apple Reminders MCP, VSCodium branding |

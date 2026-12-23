@@ -1,6 +1,6 @@
 # PROJECT-STATUS — KRI (org context hub)
 
-> **Last updated:** 2026-12-21 (Foundation tenets and repo retention rule; previous: 2026-11-19 Hub documentation pass) · **Maintained by:** KRI (Kitsune Research Industries)
+> **Last updated:** 2026-12-23 (Obsidian reading room Step 1; previous: 2026-12-21 Foundation tenets and repo retention rule) · **Maintained by:** KRI (Kitsune Research Industries)
 > **Read this first when starting a new chat** — org-wide state lives here.
 
 ## Overview
@@ -28,6 +28,19 @@ not from memory of this table.
 | [Study-First-Light](https://github.com/Kitsune-Kits/Study-First-Light) | Study 001a | S1 foundation done; S2 KMOD outline merged |
 
 ## Current initiatives
+
+- **Obsidian reading room (Dec 23, Step 1 in review):** branch
+  `coco/obsidian-reading-room` rebuilds Home, adds the native Forge Map.canvas,
+  eight room notes, two reading guides, a dated archive banner, and semantic
+  Kitsune Modern light/dark surfaces with guide/path/live/archive callouts,
+  visible focus, and reduced-motion/transparency behavior. VAULT.md and
+  ORGANIZATION-SYSTEM.md now record the component vocabulary and local folder
+  map. **Open:** full active-link and file-format audit, Mac/iPad Reading View
+  and Live Preview checks, and draft PR review; merge pending the Architect's
+  word. **Next separate passes:** Piko-led firmware reading and Zaku-led CAD
+  reading, one repo at a time; Dataview only after task-name and stale-reference
+  cleanup; custom HTML/JS only for a demonstrated need. No firmware or CAD
+  source files changed in Step 1.
 
 - **Foundation retention (Dec 21):** Forward motion and Joy are retained in
   `ORG-CONTEXT.md`; [ADR-0022](docs/decisions/0022-foundation-retention.md)
