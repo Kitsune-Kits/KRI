@@ -418,9 +418,9 @@ body.theme-dark.mod-reduced-transparency {
 
 @media (max-width: 600px) {
   body {
-    --kri-text-title-1: var(--kri-text-title-2);
-    --kri-text-title-2: var(--kri-text-title-3);
-    --kri-text-display: var(--kri-text-title-1);
+    --kri-text-title-1: 1.5rem;
+    --kri-text-title-2: 1.25rem;
+    --kri-text-display: 2rem;
   }
 
   .markdown-preview-sizer {
