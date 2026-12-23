@@ -19,16 +19,16 @@ aliases: [Lazy Comet, Hoshino]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[Project-Lazy-Comet/Project-Lazy-Comet/README|README]]
-> 2. [[Project-Lazy-Comet/Project-Lazy-Comet/docs/ARCHITECTURE.md|Architecture]]
-> 3. [[Project-Lazy-Comet/Project-Lazy-Comet/docs/MESH-PROTOCOL.md|Mesh protocol]]
+> 1. [[Project-Lazy-Comet/README|README]]
+> 2. [[Project-Lazy-Comet/docs/ARCHITECTURE.md|Architecture]]
+> 3. [[Project-Lazy-Comet/docs/MESH-PROTOCOL.md|Mesh protocol]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[Project-Lazy-Comet/Project-Lazy-Comet/rhai/hoshino-node.rhai|Hoshino Rhai node]]
-> - [[Project-Lazy-Comet/Project-Lazy-Comet/docs/BLADE-SLEDS.md|Blade Sleds]]
-> - [[Project-Lazy-Comet/Project-Lazy-Comet/AGENTS|Agent guidance]]
+> - [[Project-Lazy-Comet/rhai/hoshino-node.rhai|Hoshino Rhai node]]
+> - [[Project-Lazy-Comet/docs/BLADE-SLEDS.md|Blade Sleds]]
+> - [[Project-Lazy-Comet/AGENTS|Agent guidance]]
 
 ## Live documents
 

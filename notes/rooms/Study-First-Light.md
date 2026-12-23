@@ -19,16 +19,16 @@ aliases: [First Light, Study 001a]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[Study-First-Light/Study-First-Light/README|README]]
-> 2. [[Study-First-Light/Study-First-Light/docs/components-and-dimensions|Components and dimensions]]
-> 3. [[Study-First-Light/Study-First-Light/docs/s3-cad-plan|CAD plan]]
+> 1. [[Study-First-Light/README|README]]
+> 2. [[Study-First-Light/docs/components-and-dimensions|Components and dimensions]]
+> 3. [[Study-First-Light/docs/s3-cad-plan|CAD plan]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[Study-First-Light/Study-First-Light/docs/kmod-crystal-handshake|KMOD crystal handshake]]
-> - [[Study-First-Light/Study-First-Light/docs/component-detail-audit|Component detail audit]]
-> - [[Study-First-Light/Study-First-Light/cad/first-light.scad|OpenSCAD source]]
+> - [[Study-First-Light/docs/kmod-crystal-handshake|KMOD crystal handshake]]
+> - [[Study-First-Light/docs/component-detail-audit|Component detail audit]]
+> - [[Study-First-Light/cad/first-light.scad|OpenSCAD source]]
 > - [[Study-First-Light/kri/STUDIES|Studies index]]
 
 ## Live documents

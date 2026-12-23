@@ -19,16 +19,16 @@ aliases: [Lantern Vigil, Jiminy 12]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[Project-Lantern-Vigil/Project-Lantern-Vigil/README|README]]
-> 2. [[Project-Lantern-Vigil/Project-Lantern-Vigil/docs/decisions/0001-founding-scope|Founding scope]]
-> 3. [[Project-Lantern-Vigil/Project-Lantern-Vigil/BOM.md|Bill of materials]]
+> 1. [[Project-Lantern-Vigil/README|README]]
+> 2. [[Project-Lantern-Vigil/docs/decisions/0001-founding-scope|Founding scope]]
+> 3. [[Project-Lantern-Vigil/BOM.md|Bill of materials]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[Project-Lantern-Vigil/Project-Lantern-Vigil/vigil.rhai|Vigil Rhai cart]]
-> - [[Project-Lantern-Vigil/Project-Lantern-Vigil/docs/decisions/README|Decision log]]
-> - [[Project-Lantern-Vigil/Project-Lantern-Vigil/AGENTS|Agent guidance]]
+> - [[Project-Lantern-Vigil/vigil.rhai|Vigil Rhai cart]]
+> - [[Project-Lantern-Vigil/docs/decisions/README|Decision log]]
+> - [[Project-Lantern-Vigil/AGENTS|Agent guidance]]
 
 ## Live documents
 

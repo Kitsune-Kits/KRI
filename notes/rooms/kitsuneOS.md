@@ -19,18 +19,18 @@ aliases: [KitsuneOS, Soul]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[kitsuneOS/kitsuneOS/README|README]]
-> 2. [[kitsuneOS/kitsuneOS/docs/design/system-map|System map]]
-> 3. [[kitsuneOS/kitsuneOS/docs/design/mesh-architecture|Mesh architecture]]
+> 1. [[kitsuneOS/README|README]]
+> 2. [[kitsuneOS/docs/design/system-map|System map]]
+> 3. [[kitsuneOS/docs/design/mesh-architecture|Mesh architecture]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[kitsuneOS/kitsuneOS/docs/design/hardware-target|Hardware target]]
-> - [[kitsuneOS/kitsuneOS/docs/design/rhai-stage-play|Rhai Stage-Play]]
-> - [[kitsuneOS/kitsuneOS/BENCH-LOG|Bench log]]
-> - [[kitsuneOS/kitsuneOS/docs/README|Documentation index]]
-> - [[kitsuneOS/kitsuneOS/AGENTS|Agent guidance]]
+> - [[kitsuneOS/docs/design/hardware-target|Hardware target]]
+> - [[kitsuneOS/docs/design/rhai-stage-play|Rhai Stage-Play]]
+> - [[kitsuneOS/BENCH-LOG|Bench log]]
+> - [[kitsuneOS/docs/README|Documentation index]]
+> - [[kitsuneOS/AGENTS|Agent guidance]]
 
 ## Live documents
 

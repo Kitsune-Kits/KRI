@@ -19,19 +19,19 @@ aliases: [Kogane, Tasogare, Tasogane]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[Project-Kogane/Project-Kogane/README|README]]
-> 2. [[Project-Kogane/Project-Kogane/docs/architecture/sled-wing-manifest|Sled and wing manifest]]
-> 3. [[Project-Kogane/Project-Kogane/docs/architecture/mesh-sync|Mesh sync architecture]]
+> 1. [[Project-Kogane/README|README]]
+> 2. [[Project-Kogane/docs/architecture/sled-wing-manifest|Sled and wing manifest]]
+> 3. [[Project-Kogane/docs/architecture/mesh-sync|Mesh sync architecture]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[Project-Kogane/Project-Kogane/kogane.rhai|Unified Rhai prop cart]]
-> - [[Project-Kogane/Project-Kogane/BOM.md|Bill of materials]]
-> - [[Project-Kogane/Project-Kogane/cad/README|CAD reading point]]
-> - [[Project-Kogane/Project-Kogane/3d-printing/README|3D-printing reading point]]
-> - [[Project-Kogane/Project-Kogane/docs/bench/g5-mesh-bench-round|G5 mesh bench round]]
-> - [[Project-Kogane/Project-Kogane/DEBUT-PLAN|Debut plan]]
+> - [[Project-Kogane/kogane.rhai|Unified Rhai prop cart]]
+> - [[Project-Kogane/BOM.md|Bill of materials]]
+> - [[Project-Kogane/cad/README|CAD reading point]]
+> - [[Project-Kogane/3d-printing/README|3D-printing reading point]]
+> - [[Project-Kogane/docs/bench/g5-mesh-bench-round|G5 mesh bench round]]
+> - [[Project-Kogane/DEBUT-PLAN|Debut plan]]
 
 ## Live documents
 

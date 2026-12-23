@@ -19,18 +19,18 @@ aliases: [Saffron Blossom, Yellow]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[Project-Saffron-Blossom/Project-Saffron-Blossom/README|README]]
-> 2. [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/ARCHITECTURE.md|Architecture]]
-> 3. [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/ROADMAP.md|Roadmap]]
-> 4. [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/STYLE-GUIDE.md|Style guide]]
+> 1. [[Project-Saffron-Blossom/README|README]]
+> 2. [[Project-Saffron-Blossom/docs/ARCHITECTURE.md|Architecture]]
+> 3. [[Project-Saffron-Blossom/docs/ROADMAP.md|Roadmap]]
+> 4. [[Project-Saffron-Blossom/docs/STYLE-GUIDE.md|Style guide]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/DESIGN-SPEC.md|Design spec]]
-> - [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/FABRICATION-PLAN.md|Fabrication plan]]
-> - [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/BLADE-SLEDS.md|Blade Sleds]]
-> - [[Project-Saffron-Blossom/Project-Saffron-Blossom/docs/MESH-PROTOCOL.md|Mesh protocol]]
+> - [[Project-Saffron-Blossom/docs/DESIGN-SPEC.md|Design spec]]
+> - [[Project-Saffron-Blossom/docs/FABRICATION-PLAN.md|Fabrication plan]]
+> - [[Project-Saffron-Blossom/docs/BLADE-SLEDS.md|Blade Sleds]]
+> - [[Project-Saffron-Blossom/docs/MESH-PROTOCOL.md|Mesh protocol]]
 
 ## Live documents
 

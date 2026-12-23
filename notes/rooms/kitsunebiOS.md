@@ -19,14 +19,14 @@ aliases: [kitsunebios, Retired Shell]
 ## Choose a reading path
 
 > [!path]- Read the honest record
-> 1. [[kitsunebios/kitsunebios/README|README and retirement notice]]
-> 2. [[kitsunebios/kitsunebios/docs/decisions/0002-shell-retirement|Retirement ADR]]
+> 1. [[kitsunebios/README|README and retirement notice]]
+> 2. [[kitsunebios/docs/decisions/0002-shell-retirement|Retirement ADR]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Trace the decisions
-> - [[kitsunebios/kitsunebios/docs/decisions/0001-shell-platform-decisions|Original platform decisions]]
-> - [[kitsunebios/kitsunebios/AGENTS|Historical agent guidance]]
+> - [[kitsunebios/docs/decisions/0001-shell-platform-decisions|Original platform decisions]]
+> - [[kitsunebios/AGENTS|Historical agent guidance]]
 
 ## Live documents
 

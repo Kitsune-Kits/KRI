@@ -19,17 +19,17 @@ aliases: [KRI hub, Org hub]
 ## Choose a reading path
 
 > [!path]- Understand the project
-> 1. [[kri/kri/README|README]]
-> 2. [[kri/kri/ORG-CONTEXT|Org context and glossary]]
-> 3. [[kri/kri/docs/README|Documentation map]]
+> 1. [[kri/README|README]]
+> 2. [[kri/ORG-CONTEXT|Org context and glossary]]
+> 3. [[kri/docs/README|Documentation map]]
 >
 > When you need current state, use the canonical documents below rather than a copied summary.
 
 > [!path]- Build, review, or dig deeper
-> - [[kri/kri/AGENTS|Agent operating standard]]
-> - [[kri/kri/docs/decisions/README|Decision log]]
-> - [[kri/kri/BRAND-AESTHETIC|Kitsune Modern design language]]
-> - [[kri/kri/STUDIES|Studies index]]
+> - [[kri/AGENTS|Agent operating standard]]
+> - [[kri/docs/decisions/README|Decision log]]
+> - [[kri/BRAND-AESTHETIC|Kitsune Modern design language]]
+> - [[kri/STUDIES|Studies index]]
 
 ## Live documents
 
