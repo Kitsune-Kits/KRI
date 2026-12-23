@@ -1,0 +1,249 @@
+{
+  "nodes": [
+    {
+      "id": "group-guides",
+      "type": "group",
+      "label": "Reading guides",
+      "x": 40,
+      "y": 40,
+      "width": 480,
+      "height": 1280
+    },
+    {
+      "id": "group-hub",
+      "type": "group",
+      "label": "Organization hub",
+      "x": 580,
+      "y": 40,
+      "width": 440,
+      "height": 600
+    },
+    {
+      "id": "group-soul",
+      "type": "group",
+      "label": "Soul and retired Shell",
+      "x": 1080,
+      "y": 300,
+      "width": 440,
+      "height": 760
+    },
+    {
+      "id": "group-vessels",
+      "type": "group",
+      "label": "Vessels and Study",
+      "x": 1580,
+      "y": 40,
+      "width": 460,
+      "height": 1280
+    },
+    {
+      "id": "text-welcome",
+      "type": "text",
+      "text": "# Forge Map\nA reading room, not a second status ledger.\n\n[[kri/notes/Home|Home]] · [[kri/notes/Forge Notes|All guides and rooms]]\n\nSelect a room card. Labelled edges explain the relationships; every room also has a plain linked list on Home.",
+      "x": 80,
+      "y": 80,
+      "width": 400,
+      "height": 180
+    },
+    {
+      "id": "file-start",
+      "type": "file",
+      "file": "kri/notes/guides/Start Here.md",
+      "x": 80,
+      "y": 300,
+      "width": 400,
+      "height": 190,
+      "color": "#C9A227"
+    },
+    {
+      "id": "file-reading",
+      "type": "file",
+      "file": "kri/notes/guides/Reading a Repo.md",
+      "x": 80,
+      "y": 530,
+      "width": 400,
+      "height": 190,
+      "color": "#0FA898"
+    },
+    {
+      "id": "file-index",
+      "type": "file",
+      "file": "kri/notes/Forge Notes.md",
+      "x": 80,
+      "y": 760,
+      "width": 400,
+      "height": 190
+    },
+    {
+      "id": "file-vault",
+      "type": "file",
+      "file": "kri/notes/VAULT.md",
+      "x": 80,
+      "y": 990,
+      "width": 400,
+      "height": 190
+    },
+    {
+      "id": "node-kri",
+      "type": "file",
+      "file": "kri/notes/rooms/KRI.md",
+      "x": 620,
+      "y": 120,
+      "width": 360,
+      "height": 200,
+      "color": "#C9A227"
+    },
+    {
+      "id": "text-doctrine",
+      "type": "text",
+      "text": "**Shared doctrine**\n\nKRI standards and brand canon apply to every room. Each repo keeps its own PROJECT-STATUS.md and project truth.",
+      "x": 620,
+      "y": 380,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "node-soul",
+      "type": "file",
+      "file": "kri/notes/rooms/kitsuneOS.md",
+      "x": 1120,
+      "y": 380,
+      "width": 360,
+      "height": 200,
+      "color": "#0FA898"
+    },
+    {
+      "id": "node-shell",
+      "type": "file",
+      "file": "kri/notes/rooms/kitsunebiOS.md",
+      "x": 1120,
+      "y": 800,
+      "width": 360,
+      "height": 200
+    },
+    {
+      "id": "node-kogane",
+      "type": "file",
+      "file": "kri/notes/rooms/Project-Kogane.md",
+      "x": 1620,
+      "y": 100,
+      "width": 380,
+      "height": 180
+    },
+    {
+      "id": "node-lantern",
+      "type": "file",
+      "file": "kri/notes/rooms/Project-Lantern-Vigil.md",
+      "x": 1620,
+      "y": 340,
+      "width": 380,
+      "height": 180
+    },
+    {
+      "id": "node-saffron",
+      "type": "file",
+      "file": "kri/notes/rooms/Project-Saffron-Blossom.md",
+      "x": 1620,
+      "y": 580,
+      "width": 380,
+      "height": 180
+    },
+    {
+      "id": "node-comet",
+      "type": "file",
+      "file": "kri/notes/rooms/Project-Lazy-Comet.md",
+      "x": 1620,
+      "y": 820,
+      "width": 380,
+      "height": 180
+    },
+    {
+      "id": "node-first-light",
+      "type": "file",
+      "file": "kri/notes/rooms/Study-First-Light.md",
+      "x": 1620,
+      "y": 1060,
+      "width": 380,
+      "height": 180
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-doctrine",
+      "fromNode": "node-kri",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "text-doctrine",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "applies to every room",
+      "color": "#C9A227"
+    },
+    {
+      "id": "edge-kogane-pull",
+      "fromNode": "node-kogane",
+      "fromSide": "left",
+      "fromEnd": "none",
+      "toNode": "node-soul",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "pulls kitsuneOS at build time",
+      "color": "#0FA898"
+    },
+    {
+      "id": "edge-lantern-soul",
+      "fromNode": "node-soul",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "node-lantern",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "shared Soul pattern",
+      "color": "#0FA898"
+    },
+    {
+      "id": "edge-saffron-soul",
+      "fromNode": "node-soul",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "node-saffron",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "shared Soul",
+      "color": "#0FA898"
+    },
+    {
+      "id": "edge-comet-soul",
+      "fromNode": "node-soul",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "node-comet",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Soul and radio-edge architecture",
+      "color": "#0FA898"
+    },
+    {
+      "id": "edge-first-soul",
+      "fromNode": "node-soul",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "node-first-light",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Soul and blade KMOD",
+      "color": "#0FA898"
+    },
+    {
+      "id": "edge-shell-retirement",
+      "fromNode": "node-shell",
+      "fromSide": "top",
+      "fromEnd": "none",
+      "toNode": "node-soul",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "label": "functions live on · retired 2026-11-18",
+      "color": "#8D979A"
+    }
+  ]
+}
