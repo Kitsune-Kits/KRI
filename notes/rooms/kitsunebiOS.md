@@ -11,7 +11,7 @@ aliases: [kitsunebios, Retired Shell]
 
 > *The Shell of the Vessel: a historical Linux userspace line, preserved at its best-kept state.*
 
-> [!archive] Retired and archived
+> [!archive] Retired; preserved as history
 > **What this is:** The retired Linux Shell repo. Its functions passed to kitsuneOS, and the ESP32-P4 took the prop-mesh display seat.
 >
 > **How it fits:** This room is for history and reference, not new development. The retirement record explains what closed and what never happened.

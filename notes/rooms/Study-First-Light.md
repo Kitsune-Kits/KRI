@@ -29,7 +29,7 @@ aliases: [First Light, Study 001a]
 > - [[Study-First-Light/docs/kmod-crystal-handshake|KMOD crystal handshake]]
 > - [[Study-First-Light/docs/component-detail-audit|Component detail audit]]
 > - [[Study-First-Light/cad/first-light.scad|OpenSCAD source]]
-> - [[Study-First-Light/kri/STUDIES|Studies index]]
+> - [[kri/STUDIES|Studies index]]
 
 ## Live documents
 

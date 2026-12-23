@@ -14,7 +14,7 @@ aliases: [KitsuneOS, Soul]
 > [!guide] Welcome to this room
 > **What this is:** The Rust prop operating system for RP2350, including the MCU-independent kri-soul core and the shared prop-mesh architecture.
 >
-> **How it fits:** Vessel repos pull kitsuneOS at build time. System, hardware, display, and mesh decisions have their own design documents here.
+> **How it fits:** Project-Kogane pulls kitsuneOS at build time; each other Vessel and Study documents its own use of the shared Soul. System, hardware, display, and mesh decisions have their own design documents here.
 
 ## Choose a reading path
 
