@@ -169,11 +169,14 @@ Known limitation: batch-retagging entire archived folder trees is not native —
 
 ---
 
-## 7. Obsidian Vault Layer (October 2026)
+## 7. Obsidian Vault Layer (reading room pass, December 2026)
 
 Obsidian is the reading room, not the archive: **the repos remain the source of truth.**
 
-- **Vault root:** open ~/GitLab/ (the local repos folder, §3) as one vault spanning all clones. The .obsidian/ config then lives at ~/GitLab/.obsidian/ — *outside every repo*, so no repo is dirtied and no .gitignore is needed. Never open a single repo as its own vault.
-- **The layer lives in kri/notes/** — Home (front-door MOC), Forge Notes (digest), VAULT (doctrine + setup). See notes/VAULT.md. Removable in one folder delete — Obsidian Protocol spirit, no glue, no lock-in.
-- **Notes link and digest; they never fork state.** PROJECT-STATUS.md in each repo stays the single source of truth. When a note and a repo disagree, the repo wins and the note gets fixed.
-- **Under the surface, nothing changes:** git, CI, MRs, persona attribution, VS Code. A note edit is a commit like any other; commits happen in VS Code or the terminal, not inside Obsidian.
+- **Vault root:** open ~/GitLab/ (the local repos folder, §3) as one vault spanning all clones. The folder name is retained local convention; canonical remotes live in the Kitsune-Kits GitHub organization. The .obsidian/ config stays at ~/GitLab/.obsidian/, outside every repo. Never open a single repo as its own vault.
+- **The layer lives in kri/notes/:** Home (front door), Forge Map.canvas (clickable native JSON Canvas), Forge Notes (guide and room index), rooms/ (eight stable orientation notes), guides/ (Start Here and How to Read a Repo), archive/ (dated historical snapshots), theme/ (Kitsune Modern), and VAULT.md (doctrine, setup, and the canonical-repo-to-local-folder map). See notes/VAULT.md. The layer remains removable without loss of repo data.
+- **Notes link and guide; they never fork state.** PROJECT-STATUS.md in each repo stays canonical for current state. Room notes intentionally omit copied phases, countdowns, CI claims, and status tables. When a note and a repo disagree, the repo wins and the note gets fixed.
+- **Native interaction first:** Canvas cards and labelled edges, collapsible path callouts, wiki-links, backlinks, bookmarks, and Mermaid. Home keeps a plain linked-list fallback. Dataview waits for task-file cleanup; custom HTML or JavaScript requires a demonstrated need.
+- **One shared surface vocabulary:** semantic light and dark tokens, guide/path/live/archive callouts, visible keyboard focus, contrast-checked text and links, mobile type sizing, reduced motion, and reduced transparency. Meaning is carried by text and structure, never color alone.
+- **Under the surface, nothing changes:** git, CI, PRs, persona attribution, and VS Code. A note edit is a commit like any other; commits happen in VS Code or the terminal, not blindly inside Obsidian.
+- **Later reading passes remain separate:** firmware and CAD documentation become more readable one repo at a time after their own grounding and viewer-support checks. No firmware or CAD source files are changed by the reading-room layer itself.

@@ -1,72 +1,103 @@
-# The KRI Vault — Doctrine & Setup
+# The KRI Vault: Doctrine & Setup
 
 > Obsidian is the reading room. The repos are the archive.
-> Everything in this folder is a pretty UI laid over the repos — the real work stays under the surface.
+> This layer is designed for people: orientation, visual explanations, and deliberate paths into the work.
 
 ## The Three Laws of the Vault Layer
 
-1. **The repos are the truth.** Every PROJECT-STATUS.md, ADR, design doc, and plan lives in its repo. Vault notes link and digest — they never fork state. If a note and a repo disagree, the repo wins and the note gets fixed.
-2. **One vault, spanning all clones.** Open ~/GitLab/ (the existing local repos folder, per ORGANIZATION-SYSTEM §3) as a single Obsidian vault. The Obsidian config then lands in ~/GitLab/.obsidian/ — *outside every repo*, so no .gitignore is needed and no repo is dirtied. **Never open a single repo as its own vault** — that drops an .obsidian/ folder inside it.
-3. **Removable, no glue — the Obsidian Protocol spirit.** The entire layer is kri/notes/ plus ~/GitLab/.obsidian/. Delete both and zero repo data is lost. Obsidian can be uninstalled tomorrow with nothing of value inside it.
+1. **The repos are the truth.** Every PROJECT-STATUS.md, ADR, design doc, and plan lives in its repo. Vault notes link and guide; they never fork state. If a note and a repo disagree, the repo wins and the note gets fixed.
+2. **One vault, spanning all clones.** Open ~/GitLab/ (the existing local repos folder, per ORGANIZATION-SYSTEM §3) as a single Obsidian vault. The folder name is local history; the canonical remotes are in the Kitsune-Kits GitHub organization. The Obsidian config lands in ~/GitLab/.obsidian/, outside every repo. **Never open a single repo as its own vault.**
+3. **Removable, no glue: the Obsidian Protocol spirit.** The entire layer is kri/notes/ plus ~/GitLab/.obsidian/. Delete both and zero repo data is lost. Obsidian can be uninstalled tomorrow with nothing of value inside it.
 
-*Amended 2026-10-31 (Door 2): the vault root is now a local-only meta-repo — scaffolding, not truth. See the Door 2 section below.*
+*Amended 2026-10-31 (Door 2): the vault root is a local-only meta-repo, not truth. Amended 2026-12-23: the reading room gains a visual map, guided rooms, and a shared surface vocabulary.*
 
 ## Under the Surface (what does NOT change)
 
-- Git, CI, MRs, persona attribution — untouched. A note edit is a commit like any other, with branch prefix and trailers.
-- VS Code edits these same files happily. Wiki-links and plugin blocks are inert text to every non-Obsidian tool.
-- Commits are made in VS Code or the terminal — the org default. Obsidian stays the reading room. (The Obsidian Git plugin is allowed, but pick one owner per file state; never let both commit blindly.)
+- Git, CI, PRs, persona attribution: untouched. A note edit is a commit like any other, with branch prefix and trailers.
+- VS Code edits these same files happily. Wiki-links, Canvas JSON, and plugin blocks remain ordinary text to non-Obsidian tools.
+- Commits are made in VS Code or the terminal. Obsidian stays the reading room. If Obsidian Git is used, pick one owner per file state; never let two tools commit blindly.
 
-## Setup (once, ~2 minutes)
+## Setup (once, about 2 minutes)
 
-1. Obsidian → "Open folder as vault" → ~/GitLab
-2. Core plugins on: Graph, Backlinks, Outline, Tags
-3. Optional community plugins: Dataview (indexes and dashboards), Homepage (make Home the landing note)
-4. Start walking from [[kri/notes/Home|Home]]
-5. Link caveat: links assume clone folders are named exactly as the GitLab repos (kitsuneOS, Project-Kogane, ...) inside ~/GitLab/. Rename a clone → update Home.md.
+1. Obsidian → Open folder as vault → ~/GitLab.
+2. Core plugins on: **Canvas**, Graph, Backlinks, Outline, Tags.
+3. Optional: Homepage can make Home the landing note. **Dataview is deferred** until task-file names and stale task references are cleaned up; the reading room does not need it.
+4. Start at [[kri/notes/Home|Home]], then open [[kri/notes/Forge Map.canvas|the Forge Map]].
+5. Keep the clone folder names in the map below. Wiki-links use these local folder names, which are not always identical to canonical repo names.
 
 ## What Lives Where
 
-- **Each repo** — the truth: PROJECT-STATUS.md, ADRs, design docs, plans, code
-- **kri/notes/** — the layer: Home (front door MOC), Forge Notes (digest)
-- **~/GitLab/.obsidian/** — app config; ignored by every repo and by the root meta-repo, never committed
-- **iPad** — Working Copy clones linked into an Obsidian vault (the ritual below)
-- **Nowhere else** — no mirrored repo copies, ever; the repos are the single home (ORGANIZATION-SYSTEM §3)
+- **Each repo:** the truth, including PROJECT-STATUS.md, ADRs, design docs, plans, firmware, CAD, and bench evidence.
+- **kri/notes/Home.md:** the front door, with guided paths, an embedded Forge Map, and a plain linked-list fallback.
+- **kri/notes/Forge Map.canvas:** a native JSON Canvas with clickable room cards and labelled relationship edges.
+- **kri/notes/Forge Notes.md:** the guide and room index, not a copied status digest.
+- **kri/notes/rooms/:** eight stable orientation rooms. They explain what a repo is and where to read next; they do not duplicate phases, countdowns, CI claims, or current-status tables.
+- **kri/notes/guides/:** [[kri/notes/guides/Start Here|Start Here]] and [[kri/notes/guides/Reading a Repo|How to Read a Repo]].
+- **kri/notes/archive/:** dated historical snapshots with explicit archive banners, including [[kri/notes/archive/2026-10-14-Forge-Notes|the 2026-10-14 Forge Notes snapshot]]. Archive material is never presented as current.
+- **kri/notes/theme/kri-theme.css:** the removable Kitsune Modern surface.
+- **kri/notes/VAULT.md:** this doctrine and setup record.
+- **kri/notes/TASKS-DOCTRINE.md:** existing task-layer canon, awaiting its own freshness pass.
+
+### Clone folder map
+
+| Canonical GitHub repo | Vault folder | Reason |
+|---|---|---|
+| KRI | `kri` | Existing local name retained |
+| kitsuneOS | `kitsuneOS` | Exact repo name |
+| Project-Kogane | `Project-Kogane` | Exact repo name |
+| Project-Lantern-Vigil | `Project-Lantern-Vigil` | Exact repo name |
+| Project-Saffron-Blossom | `Project-Saffron-Blossom` | Exact repo name |
+| Project-Lazy-Comet | `Project-Lazy-Comet` | Exact repo name |
+| Study-First-Light | `Study-First-Light` | Exact repo name |
+| kitsunebiOS | `kitsunebios` | Existing local name retained; retired history |
+
+Do not rename a clone casually. If a folder changes, update every affected wiki-link and Canvas file target in the same reviewed change.
+
+### Interaction vocabulary
+
+- **Canvas cards and edges:** select a room card to open it; read edge labels for doctrine, build-time, shared-Soul, and retirement relationships; use Zoom to fit when needed.
+- **Collapsible path callouts:** choose a reading path without front-loading every route.
+- **Wiki-links, backlinks, and bookmarks:** move between orientation and live repo documents while keeping a trail back.
+- **Mermaid:** the Start Here guide carries a small organization diagram.
+- **Plain links:** Home always retains a non-visual route to every room. Custom HTML or JavaScript requires a demonstrated need; native Obsidian features come first.
 
 ## The iPad Ritual (Working Copy)
 
-The iPad cannot open the Mac's folders — Working Copy is the bridge: a real git client that clones, pulls, commits, and pushes.
+The iPad cannot open the Mac's folders. Working Copy is the bridge: a real git client that clones, pulls, commits, and pushes.
 
-1. Install Working Copy; add each repo (https://gitlab.com/kitsune-kits/&lt;repo&gt;.git) with your GitLab username + personal access token. Clone and pull are free; pushing needs the one-time premium unlock.
-2. In Obsidian on iPad: create an empty vault named kitsune-kits (stored On My iPad).
-3. In each Working Copy repo: share menu → Link Repository to Folder → a subfolder inside the vault folder, named exactly as the repo (kri, kitsuneOS, ...). Home's wiki-links then resolve exactly like on the Mac.
-4. Rhythm: pull in Working Copy before reading, edit in Obsidian, commit + push in Working Copy after.
-5. The iPad vault's .obsidian config lives in the vault root, never inside a repo — the doctrine holds on both devices.
+1. Install Working Copy, connect your GitHub account, and add each repo by its canonical URL: `https://github.com/Kitsune-Kits/<repo>.git`.
+2. In Obsidian on iPad, create an empty vault named kitsune-kits, stored On My iPad.
+3. In each Working Copy repo, use Share → Link Repository to Folder → choose a subfolder inside the vault. Name that subfolder exactly as shown in the **Clone folder map** above, not automatically after the canonical repo name.
+4. Rhythm: pull in Working Copy before reading; edit deliberately; commit and push in Working Copy or another git client afterward.
+5. The iPad vault's .obsidian config lives in the vault root, never inside a repo. The three laws hold on both devices.
 
-## The Theme — Kitsune Modern
+## The Theme: Kitsune Modern
 
-*Tradition is the structure, the future is the light.* One snippet carries the brand into the vault: paper Foxfire White #F4F7F8, ink Sumi #0E1113, Gold-Leaf at the joints (titles, the breathing tab glow), jade for the living (links, active states), crimson for the sacred (errors and seals only — never beside jade in one component). Mincho for headings, Sans for body, Mono for code. Neon green does not exist in a polite universe.
+*Tradition is the structure, the future is the light.* The snippet uses semantic tokens for two deliberate appearances: Foxfire White paper with Sumi Ink in light mode, and Foxfire White reading on Sumi Ink in dark mode. Sans carries working headings and body text, Mincho is earned for the inline title and ceremony, and Mono carries code. Gold-Leaf lives at joints and large dark-ground lettering, not small text on light paper. Jade marks links and living states; crimson is reserved for errors and seals.
 
-- **Canonical source:** notes/theme/kri-theme.css in this repo. Presentation only — the repos stay the truth, and the theme never touches a repo's own files.
-- **Mac ritual:** install the Mincho once (brew install --cask font-shippori-mincho), then copy the snippet into the vault and enable it:
+- **Canonical source:** [[kri/notes/theme/kri-theme.css|kri-theme.css]]. Presentation only; the theme never changes repo content.
+- **Shared callout forms:** `guide` for orientation, `path` for collapsible reading routes, `live` for canonical current documents and freshness rules, and `archive` for historical material. Every form has a text label; color is never the only carrier of meaning.
+- **Accessibility:** visible keyboard focus, contrast-checked text and link tokens, a mobile type scale, reduced-transparency solid surfaces, and a static Foxfire glow when reduced motion is requested.
+- **Mac ritual:** install the Mincho once with `brew install --cask font-shippori-mincho`, then copy the snippet into the vault:
 
       mkdir -p ~/GitLab/.obsidian/snippets
       cp ~/GitLab/kri/notes/theme/kri-theme.css ~/GitLab/.obsidian/snippets/
 
-  then Obsidian → Settings → Appearance → CSS snippets → enable **kri-theme**.
-- **iPad ritual:** the iPad vault has its own .obsidian — copy kri-theme.css from the Working Copy kri clone into the vault's .obsidian/snippets/ folder (Files app), then enable it under Settings → Appearance. On iPad the Mincho falls back gracefully (New York).
-- **Removable:** delete the snippet and the theme is gone — no glue, no lock-in. The third law holds.
+  Enable **kri-theme** under Settings → Appearance → CSS snippets.
+- **iPad ritual:** copy kri-theme.css from the Working Copy kri clone into the iPad vault's .obsidian/snippets/ folder, then enable it under Settings → Appearance. New York is the graceful Mincho fallback.
+- **Removable:** delete the snippet and the theme is gone. No glue, no lock-in.
 
 ## Code in the Reading Room
 
-Source files live in the repos, and the vault spans the repos — so code is viewable in Obsidian with two switches:
+Source files live in the repos, and the vault spans the repos.
 
-1. **Settings → Files & Links → Detect all file extensions — on.** Every file in every clone now appears in the file explorer and quick switcher (.rs, .lua, .c, .css, .sh, ...). Hidden folders (.git, .obsidian) stay hidden.
-2. **Community plugin: Code Viewer.** Opens 50+ extensions (Rust, Lua, C, CSS, shell, ...) with syntax highlighting through Obsidian's own renderer — colors always follow the theme, so code wears Kitsune Modern too. Read-only by default: the reading room reads; edits stay deliberate.
+1. **Settings → Files & Links → Detect all file extensions: on.** Source files appear in the file explorer and quick switcher. Hidden folders such as .git and .obsidian stay hidden.
+2. **Optional community plugin: Code Viewer** adds syntax highlighting for supported source extensions. Native Markdown reading does not depend on it. Firmware and CAD passes must verify actual Mac and iPad support before calling any source or model format readable.
 
-- Wiki-links reach code directly: Home can link [[Project-Kogane/kogane.lua|kogane.lua]] or [[kri/notes/theme/kri-theme.css|the theme itself]].
-- Trade-off: the file explorer grows dense — every repo file becomes visible. That is the point: the whole forge, readable from one room. Content search stays markdown-first; code is found by file name.
-- The anvil stays the anvil: real editing sessions belong to VS Code / terminal. (If an in-vault editor is ever wanted, the VSCode Editor plugin brings Monaco in — not default doctrine.)
+- Wiki-links can reach source directly, for example [[Project-Kogane/kogane.rhai|kogane.rhai]] or [[kri/notes/theme/kri-theme.css|the theme itself]].
+- The file explorer becomes dense when every extension is visible. Home, the Forge Map, and room notes are the curated routes; the explorer is not the front door.
+- Real editing sessions belong to VS Code or the terminal. An in-vault editor is not default doctrine.
+- STL, STEP, and other CAD exchange formats need a documented external viewing ritual where Obsidian has no native renderer. The vault links to that ritual rather than imitation rendering.
 
 ## Door 2 — the Vault Root Meta-Repo (ruling of 2026-10-31)
 
