@@ -1,0 +1,60 @@
+
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Kitsune Modern",
+  "author": "Kitsune Kits (ported from the VSCodium-brand themes)",
+  "themes": [
+    {
+      "name": "Kitsune Modern (Foxfire)",
+      "appearance": "light",
+      "style": {
+        "editor.background": "#F4F7F8ff",
+        "editor.foreground": "#0E1113ff",
+        "editor.gutter.background": "#F4F7F8ff",
+        "editor.line_number": "#8D979Aff",
+        "editor.active_line_number": "#5C6A6Dff",
+        "editor.active_line.background": "#EDF2F3ff",
+        "editor.document_highlight.read_background": "#C9A22714",
+        "editor.document_highlight.write_background": "#C9A22726",
+        "panel.background": "#F4F7F8ff",
+        "title_bar.background": "#E3EAEBff",
+        "tab.active_background": "#F4F7F8ff",
+        "tab.inactive_background": "#EDF2F3ff",
+        "status_bar.background": "#0E1113ff",
+        "terminal.background": "#F4F7F8ff",
+        "terminal.foreground": "#0E1113ff",
+        "border.focused": "#0FA898ff",
+        "element.selected": "#0FA89821",
+        "element.hover": "#0FA89812",
+        "elevated_surface.background": "#EDF2F3ff",
+        "scrollbar.thumb.background": "#5C6A6D26",
+        "scrollbar.thumb.hover_background": "#5C6A6D40",
+        "element.active": "#0B8A7Eff",
+        "element.background": "#F4F7F8ff",
+        "border": "#D7E0E2ff",
+        "text.accent": "#0FA898ff",
+        "background": "#F4F7F8ff",
+        "text": "#0E1113ff",
+        "text.muted": "#8D979Aff",
+        "syntax": {
+          "comment": { "color": "#8D979Aff", "font_style": "italic" },
+          "string": { "color": "#0B8A7Eff" },
+          "string.escape": { "color": "#A8891Fff" },
+          "number": { "color": "#A8891Fff" },
+          "constant": { "color": "#A8891Fff" },
+          "keyword": { "color": "#D0342Cff" },
+          "tag": { "color": "#D0342Cff" },
+          "function": { "color": "#0B8A7Eff" },
+          "type": { "color": "#A8891Fff" },
+          "variable.parameter": { "color": "#3A464Aff" },
+          "property": { "color": "#3A464Aff" },
+          "punctuation": { "color": "#5C6A6Dff" },
+          "title": { "color": "#A8891Fff", "font_weight": 700 },
+          "diff.plus": { "color": "#0B8A7Eff" },
+          "diff.minus": { "color": "#D0342Cff" },
+          "attribute": { "color": "#A8891Fff" }
+        }
+      }
+    }
+  ]
+}

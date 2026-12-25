@@ -1,0 +1,22 @@
+{
+  "$schema": "https://zed.dev/schema/settings.json",
+  "theme": { "mode": "system", "light": "Kitsune Modern (Foxfire)", "dark": "Kitsune Modern (Sumi)" },
+  "icon_theme": { "mode": "system", "light": "Zed (Default)", "dark": "Zed (Default)" },
+  "vim_mode": false,
+  "base_keymap": "VSCode",
+  "telemetry": { "metrics": false, "diagnostics": false },
+  "file_scan_exclusions": ["**/.DS_Store", "**/target"],
+  "file_types": { "Rust": ["rhai"] },
+  "languages": {
+    "Rust": {
+      "tab_size": 4,
+      "format_on_save": "on",
+      "lsp": { "rust-analyzer": { "initialization_options": { "checkOnSave": { "command": "clippy" } } } }
+    },
+    "TOML": { "tab_size": 2 }
+  },
+  "assistant": { "enabled": true, "version": "1" },
+  "agent_servers": {
+    "Mistral Vibe": { "type": "custom", "command": "vibe-acp", "args": [], "env": {} }
+  }
+}
