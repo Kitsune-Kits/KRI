@@ -1,14 +1,15 @@
 {
   "name": "workshop-setup",
-  "version": 1,
-  "updated": "2026-12-20",
-  "description": "Agent-readable database of the KRI fabrication workshop setup. Generated from Workshop Config v2.4 (effective 2026-11-14), ratified by the Architect's word. Maintained by KRI (Coco: records; Zaku: fabrication).",
+  "version": 2,
+  "updated": "2026-12-25",
+  "description": "Agent-readable database of the KRI fabrication workshop setup. Generated from Workshop Config v2.5 (equipment-standard addendum effective 2026-12-25 over v2.4, 2026-11-14). Maintained by KRI (Coco: records; Zaku: fabrication; Nui: garmenting). Machine floor decision: docs/decisions/0023-shop-equipment-standard.md (ADR-0023, Proposed).",
   "scope": "Machines, H2C nozzle loadout, AMS layout, BaBo storage towers, the Silo sample library, consumables doctrine, and the pending list. Project-specific procurement lives with project pages, not here.",
   "source": {
     "document": "Workshop Config",
-    "version": "2.4",
-    "effective": "2026-11-14",
-    "compiled": "2026-12-20",
+    "version": "2.5",
+    "effective": "2026-12-25",
+    "base": "v2.4 effective 2026-11-14",
+    "compiled": "2026-12-25",
     "twins": [
       "workshop-setup.md",
       "workshop-setup.csv"
@@ -21,7 +22,7 @@
       "name": "Bambu Lab H2C",
       "role": "flagship",
       "status": "active",
-      "details": "IDEX + Vortek 6-hotend rack; fully enclosed; ~65 °C actively heated chamber; Vortek swapping; up to 350 °C — engineering-material capable"
+      "details": "IDEX + Vortek 6-hotend rack; fully enclosed; ~65 °C actively heated chamber; up to 350 °C — engineering-material capable; on-printer 10 W / 40 W laser module"
     },
     {
       "id": "x2d-fleet",
@@ -29,6 +30,34 @@
       "role": "fleet",
       "status": "incoming — delivery pending",
       "details": "dual-nozzle mechanical switching; support removal + low-waste multicolor"
+    },
+    {
+      "id": "bambu-r1",
+      "name": "Bambu Lab R1",
+      "role": "standalone CO2 laser — complex cutting + engraving",
+      "status": "planned purchase (ADR-0023)",
+      "details": "55 W CO2; 600 × 300 mm bed; $2,499 US; cuts 18 mm walnut / 20 mm acrylic in one pass; clear acrylic, wood, leather, fabric; engraves glass / slate / coated metal; conveyor to 3 m + rotary bundle; CO2 tube is a replaceable consumable; cannot mark bare metal"
+    },
+    {
+      "id": "formlabs-form-4",
+      "name": "Formlabs Form 4",
+      "role": "resin (mSLA) — clear + exotic resins",
+      "status": "planned purchase (ADR-0023)",
+      "details": "200 × 125 × 210 mm; 23+ validated resins + Open Material Mode; 98.7% third-party print success; $2,625 basic / $5,461 complete with Wash + Cure; Form 4L deferred unless a part exceeds the envelope; no Form 5 announced as of 2026-12-25 — do not wait for one"
+    },
+    {
+      "id": "pfaff-quilt-expression-725",
+      "name": "Pfaff Quilt Expression 725",
+      "role": "garmenting + fittings (everything that touches the skin)",
+      "status": "planned purchase (ADR-0023)",
+      "details": "730 stitches; 8 in color touchscreen; laser guide; AI presser-foot recognition; Stitch Creator; 250 mm workspace; Original IDT dual feed holds webbing up to 1–2 layers; ~£2,999 / ~€3,499 — confirm current US dealer price before ordering"
+    },
+    {
+      "id": "industrial-walking-foot-1245",
+      "name": "Industrial walking-foot machine (1245-class)",
+      "role": "load-bearing harness webbing (heavy stacks at anchor points)",
+      "status": "pending the Architect's word (ADR-0023 open dependency)",
+      "details": "~$1,100 serviced used, $1.5k–$3k new; the 725's IDT covers light-to-medium duty only — domestic machines skip stitches and risk timing damage on quarter-inch webbing stacks"
     }
   ],
   "nozzle_loadout": {
@@ -278,6 +307,7 @@
     "Orange finish fork — PETG Basic Orange (30301) is glossier than PETG Matte Gray: accept the gloss stripe or hunt a matte orange third-party; the swatch decides",
     "Teal insert finish — Translucent Teal (glossy) confirmed; matte teal not verified; translucent edge-lit inserts proposed",
     "Armory — mobile home proposal: BaBo transport box carrying the torx rail, flat-/button-head stock, heat-sets",
-    "H2C riser design (Engine) — geometry gate: scale drawing before any CAD; all dimensions from measurement, never memory"
+    "H2C riser design (Engine) — geometry gate: scale drawing before any CAD; all dimensions from measurement, never memory",
+    "Industrial walking-foot machine (1245-class) for load-bearing harness webbing — the 725's IDT holds 1–2 layers only (ADR-0023 open dependency)"
   ]
 }
