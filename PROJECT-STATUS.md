@@ -1,6 +1,6 @@
 # PROJECT-STATUS — KRI (org context hub)
 
-> **Last updated:** 2026-12-23 (Obsidian reading room Step 1; previous: 2026-12-21 Foundation tenets and repo retention rule) · **Maintained by:** KRI (Kitsune Research Industries)
+> **Last updated:** 2026-12-25 (Obsidian reading room Step 1 after the shop equipment standard, ADR-0023; previous: 2026-12-21 Foundation tenets and repo retention rule) · **Maintained by:** KRI (Kitsune Research Industries)
 > **Read this first when starting a new chat** — org-wide state lives here.
 
 ## Overview
@@ -55,6 +55,7 @@ not from memory of this table.
   `f7ac5a879e9db84ddd5bde99916311c00add2080`; this status record is complete.
 
 - **Workshop setup record (Dec 20):** the workshop config lives in `docs/reference/` as a three-reading twin — [MD](docs/reference/workshop-setup.md), [CSV](docs/reference/workshop-setup.csv), [JSON agent database](docs/reference/workshop-setup.json) — on branch `coco/workshop-setup-record`; PR pending the Architect's word.
+- **Shop equipment standard (Dec 25):** the forge's machine floor ruled in the 2026-12-25 sitting and filed as [ADR-0023](docs/decisions/0023-shop-equipment-standard.md) (**Proposed** — acceptance pending the Architect's word) on branch `zaku/shop-equipment-standard`: Bambu H2C (owned) for FDM + on-printer laser, Bambu R1 standalone CO2 laser for cutting/engraving, Formlabs Form 4 for clear/exotic resin (no Form 5 announced as of 2026-12-25 — do not wait for one), Pfaff Quilt Expression 725 for garmenting. Workshop twins bumped to v2.5 in `docs/reference/`. **Open:** industrial walking-foot machine (1245-class) for load-bearing harness webbing — pending the Architect's word. PR pending the Architect's word.
 - **Hub documentation pass (Nov 19):** the hub's paper is dressed —
   `docs/README.md` (the documentation map) added; the front-door README
   caught up (Shell retirement facts, Lantern Vigil + MomoCon debut rows,
@@ -132,7 +133,7 @@ not from memory of this table.
   (non-blocking) — verifies guidance files exist, KRI link resolves, and
   warns when `PROJECT-STATUS.md` is >30 days stale.
 - **Decision log (done, Sept 16):** ADR convention in `docs/decisions/`.
-- **Rust-primary switchover (Sept 23, kitsuneOS ADR-0004):** Rust is canonical; rust-check blocking; C-only CI jobs retired; C tree frozen as the R2 golden-harness reference. Kogane rewired (build.sh --firmware → cargo). **Manual step pending:** create the `legacy/c-reference` tag in the kitsuneOS UI (connector cannot create tags). Commits: kitsuneOS `2fe60c15`, Kogane `90274f4a`.
+- **Rust-primary switchover (Sept 23, kitsuneOS ADR-0004):** Rust is canonical; `rust-check` is a **blocking** CI gate; the C-only CI jobs are retired; the C tree is **frozen** on main as the R2 golden-harness reference (not deleted). **Manual step pending:** create the `legacy/c-reference` tag in the kitsuneOS UI (connector cannot create tags). Commits: kitsuneOS `2fe60c15`, Kogane `90274f4a`.
 - **Study tier + Study 001a: First Light (Sept 23):** ADR-0005 defines the
   Study tier and numbering; STUDIES.md is the canonical index. First Light is
   a buildable in-universe lightsaber on kitsuneOS with the NFC kyber-crystal
