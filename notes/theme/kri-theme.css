@@ -1,122 +1,349 @@
 /* ============================================================
    kri-theme.css / Kitsune Research Industries
-   Obsidian theme snippet — Kitsune Modern
-   "Tradition is the structure, the future is the light."
-   Canon: kri BRAND.md + docs/decisions/0001-brand-palette-cold-white
-   Install: copy into <vault>/.obsidian/snippets/, enable under
-   Settings → Appearance → CSS snippets.
+   Obsidian snippet: Kitsune Modern
+   Tradition is the structure; the future is the light.
+   Canon: BRAND.md, BRAND-TYPOGRAPHY.md, BRAND-AESTHETIC.md
+   Install: copy to <vault>/.obsidian/snippets/ and enable it under
+   Settings -> Appearance -> CSS snippets.
    ============================================================ */
 
-/* ——— Type families (BRAND-TYPOGRAPHY canon) ——— */
+/* Brand, type, spacing, and light-appearance semantic tokens. */
 body {
-  --kri-mincho: "Shippori Mincho", "New York", "Songti SC", "Hiragino Mincho ProN", serif;
-  --kri-sans: "Inter", "SF Pro Text", -apple-system, "Helvetica Neue", sans-serif;
-  --kri-mono: "SF Mono", "JetBrains Mono", "Menlo", monospace;
+  color-scheme: light;
 
-  --font-text-override: var(--kri-sans);
-  --font-monospace-override: var(--kri-mono);
+  --kri-mincho: "Shippori Mincho", "New York", "Songti SC", "Hiragino Mincho ProN", serif;
+  --kri-sans: "SF Pro", "Inter", -apple-system, system-ui, sans-serif;
+  --kri-mono: "SF Mono", "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+
+  --kri-text-caption: 0.75rem;
+  --kri-text-small: 0.875rem;
+  --kri-text-body: 1rem;
+  --kri-text-body-lg: 1.125rem;
+  --kri-text-title-3: 1.25rem;
+  --kri-text-title-2: 1.5rem;
+  --kri-text-title-1: 2rem;
+  --kri-text-display: 2.5rem;
+  --kri-leading-tight: 1.2;
+  --kri-leading-title: 1.25;
+  --kri-leading-body: 1.55;
+
+  --kri-space-1: 0.25rem;
+  --kri-space-2: 0.5rem;
+  --kri-space-3: 1rem;
+  --kri-space-4: 1.5rem;
+  --kri-space-5: 2rem;
+
+  --kri-paper: #F4F7F8;
+  --kri-ink: #0E1113;
+  --kri-gold: #C9A227;
+  --kri-crimson: #D0342C;
+  --kri-jade: #08766C;
+
+  --kri-bg: var(--kri-paper);
+  --kri-text: var(--kri-ink);
+  --kri-heading: var(--kri-ink);
+  --kri-text-muted: #5C6A6D;
+  --kri-text-faint: #5C6A6D;
+  --kri-surface-alt: #EDF2F3;
+  --kri-surface-raised: #E3EAEB;
+  --kri-border: #D7E0E2;
+  --kri-link: #08766C;
+  --kri-link-hover: #086F66;
+  --kri-focus: #08766C;
+  --kri-crimson-text: #B94238;
+  --kri-hover: rgba(8, 118, 108, 0.09);
+  --kri-selection: rgba(8, 118, 108, 0.18);
+  --kri-tag-bg: rgba(8, 118, 108, 0.10);
+  --kri-tag-bg-hover: rgba(8, 118, 108, 0.16);
+  --kri-glow: 0 0 3px rgba(201, 162, 39, 0.30);
+  --kri-glow-strong: 0 0 9px rgba(201, 162, 39, 0.65);
+
+  --kri-callout-guide: var(--kri-gold);
+  --kri-callout-guide-bg: rgba(201, 162, 39, 0.08);
+  --kri-callout-path: var(--kri-jade);
+  --kri-callout-path-bg: rgba(8, 118, 108, 0.07);
+  --kri-callout-live: var(--kri-jade);
+  --kri-callout-live-bg: rgba(8, 118, 108, 0.11);
+  --kri-callout-archive: var(--kri-text-muted);
+  --kri-callout-archive-bg: var(--kri-surface-alt);
+
+  --kri-accent-h: 174;
+  --kri-accent-s: 90;
+  --kri-accent-l: 26;
+
+  --callout-note: 190, 21%, 6%;
+  --callout-quote: 46, 68%, 47%;
+  --callout-tip: 174, 90%, 26%;
+  --callout-success: 174, 90%, 26%;
+  --callout-warning: 3, 71%, 50%;
+  --callout-error: 3, 71%, 50%;
+  --callout-guide: 46, 68%, 47%;
+  --callout-path: 174, 90%, 26%;
+  --callout-live: 174, 90%, 26%;
+  --callout-archive: 190, 8%, 40%;
 }
 
-/* ——— The paper and the ink ——— */
-body {
-  --background-primary: #F4F7F8;        /* Foxfire White — the paper */
-  --background-primary-alt: #EDF2F3;    /* one cold step off the paper */
-  --background-secondary: #EDF2F3;      /* sidebars breathe darker */
-  --background-secondary-alt: #E3EAEB;
-  --background-modifier-border: #D7E0E2;
-  --background-modifier-hover: rgba(15, 168, 152, 0.09); /* jade breath on hover */
+/* Dark is a designed appearance, not an inversion. */
+body.theme-dark {
+  color-scheme: dark;
 
-  --text-normal: #0E1113;                /* Sumi Ink — the ink, not the paper */
-  --text-muted: #5C6A6D;
-  --text-faint: #8D979A;
-  --hr-color: #D7E0E2;
-  --table-header-background: #E3EAEB;
+  --kri-jade: #0FA898;
+  --kri-bg: var(--kri-ink);
+  --kri-text: var(--kri-paper);
+  --kri-heading: var(--kri-gold);
+  --kri-text-muted: #B9C4C7;
+  --kri-text-faint: #8D979A;
+  --kri-surface-alt: #171B1E;
+  --kri-surface-raised: #20262A;
+  --kri-border: #3B4448;
+  --kri-link: #0FA898;
+  --kri-link-hover: #4FC7B8;
+  --kri-focus: #0FA898;
+  --kri-crimson-text: #F07568;
+  --kri-hover: rgba(15, 168, 152, 0.14);
+  --kri-selection: rgba(15, 168, 152, 0.24);
+  --kri-tag-bg: rgba(15, 168, 152, 0.14);
+  --kri-tag-bg-hover: rgba(15, 168, 152, 0.22);
+  --kri-glow: 0 0 3px rgba(201, 162, 39, 0.38);
+  --kri-glow-strong: 0 0 10px rgba(201, 162, 39, 0.72);
+
+  --kri-callout-guide-bg: rgba(201, 162, 39, 0.10);
+  --kri-callout-path-bg: rgba(15, 168, 152, 0.10);
+  --kri-callout-live-bg: rgba(15, 168, 152, 0.14);
+  --kri-callout-archive: var(--kri-text-muted);
+  --kri-callout-archive-bg: var(--kri-surface-alt);
+
+  --kri-accent-s: 84;
+  --kri-accent-l: 36;
+
+  --callout-note: 180, 14%, 90%;
+  --callout-quote: 46, 68%, 47%;
+  --callout-tip: 174, 84%, 36%;
+  --callout-success: 174, 84%, 36%;
+  --callout-warning: 3, 71%, 65%;
+  --callout-error: 3, 71%, 65%;
+  --callout-guide: 46, 68%, 47%;
+  --callout-path: 174, 84%, 36%;
+  --callout-live: 174, 84%, 36%;
+  --callout-archive: 195, 10%, 75%;
+}
+
+/* Map semantic tokens onto Obsidian's own variables. */
+body {
+  --font-text-override: var(--kri-sans);
+  --font-monospace-override: var(--kri-mono);
+  --font-text-size: var(--kri-text-body);
+
+  --background-primary: var(--kri-bg);
+  --background-primary-alt: var(--kri-surface-alt);
+  --background-secondary: var(--kri-surface-alt);
+  --background-secondary-alt: var(--kri-surface-raised);
+  --background-modifier-border: var(--kri-border);
+  --background-modifier-hover: var(--kri-hover);
+
+  --text-normal: var(--kri-text);
+  --text-muted: var(--kri-text-muted);
+  --text-faint: var(--kri-text-faint);
+  --hr-color: var(--kri-border);
+  --table-header-background: var(--kri-surface-raised);
+
+  --link-color: var(--kri-link);
+  --link-color-hover: var(--kri-link-hover);
+  --link-unresolved: var(--kri-text-faint);
+  --text-success: var(--kri-jade);
+  --text-error: var(--kri-crimson-text);
+  --checkbox-color: var(--kri-jade);
+  --accent-h: var(--kri-accent-h);
+  --accent-s: var(--kri-accent-s);
+  --accent-l: var(--kri-accent-l);
+
+  --h1-color: var(--kri-heading);
+  --h2-color: var(--kri-text);
+  --h3-color: var(--kri-text);
+  --h4-color: var(--kri-text);
+  --h5-color: var(--kri-text-muted);
+  --h6-color: var(--kri-text-muted);
+  --h1-font: var(--kri-sans);
+  --h2-font: var(--kri-sans);
+  --h3-font: var(--kri-sans);
+  --h4-font: var(--kri-sans);
+  --h5-font: var(--kri-sans);
+  --h6-font: var(--kri-sans);
+  --inline-title-font: var(--kri-mincho);
+  --inline-title-color: var(--kri-heading);
+  --blockquote-border-color: var(--kri-gold);
+
+  --code-background: var(--kri-surface-alt);
+  --code-normal: var(--kri-text);
+  --tag-color: var(--kri-link);
+  --tag-background: var(--kri-tag-bg);
+  --tag-background-hover: var(--kri-tag-bg-hover);
+
+  --graph-line: var(--kri-border);
+  --graph-node: var(--kri-text);
+  --graph-node-unresolved: var(--kri-text-faint);
+  --graph-node-tag: var(--kri-jade);
+  --graph-node-attachment: var(--kri-gold);
+  --graph-node-focused: var(--kri-gold);
+}
+
+body {
+  font-family: var(--kri-sans);
+  font-size: var(--kri-text-body);
+  line-height: var(--kri-leading-body);
 }
 
 ::selection {
-  background: rgba(15, 168, 152, 0.18); /* jade wash — the living, held */
+  background: var(--kri-selection);
 }
 
-/* ——— The living: jade (links, active, success) ——— */
-body {
-  --link-color: #0B8A7E;                  /* Imperial Jade, sunk for paper legibility */
-  --link-color-hover: #0FA898;           /* full Imperial Jade on approach */
-  --link-unresolved: #8D979A;
-  --text-success: #0B8A7E;
-  --checkbox-color: #0B8A7E;
-  --accent-h: 174;
-  --accent-s: 84;
-  --accent-l: 34;                        /* interactive surfaces: deep jade */
+/* Working headings use Sans. Mincho is earned by the inline title. */
+.markdown-rendered h1,
+.markdown-preview-view h1 {
+  color: var(--kri-heading);
+  font-family: var(--kri-sans);
+  font-size: var(--kri-text-title-1);
+  font-weight: 700;
+  line-height: var(--kri-leading-tight);
 }
 
-/* ——— The sacred: crimson (errors and seals only — never beside jade in one component) ——— */
-body {
-  --text-error: #D0342C;                 /* Torii Crimson */
-}
-
-/* ——— Gold-Leaf at the joints: titles and ceremony ——— */
-body {
-  --h1-color: #C9A227;                  /* Gold-Leaf — formal lettering */
-  --h2-color: #0E1113;
-  --h3-color: #0E1113;
-  --h4-color: #0E1113;
-  --h5-color: #5C6A6D;
-  --h6-color: #5C6A6D;
-  --h1-font: var(--kri-mincho);         /* the Mincho is earned */
-  --h2-font: var(--kri-mincho);
-  --h3-font: var(--kri-mincho);
-  --inline-title-font: var(--kri-mincho);
-  --inline-title-color: #C9A227;
-  --blockquote-border-color: #C9A227;   /* the Ledger margin is gold */
-}
-
-/* Kintsugi line — a gold hairline under H2 (reading + preview) */
 .markdown-rendered h2,
 .markdown-preview-view h2 {
-  border-bottom: 1px solid rgba(201, 162, 39, 0.45);
-  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--kri-gold);
+  color: var(--kri-text);
+  font-family: var(--kri-sans);
+  font-size: var(--kri-text-title-2);
+  font-weight: 600;
+  line-height: var(--kri-leading-title);
+  padding-bottom: var(--kri-space-1);
 }
 
-/* Kintsugi in Live Preview — the gold joint appears while editing, too */
+.markdown-rendered h3,
+.markdown-preview-view h3 {
+  color: var(--kri-text);
+  font-family: var(--kri-sans);
+  font-size: var(--kri-text-title-3);
+  font-weight: 600;
+  line-height: var(--kri-leading-title);
+}
+
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  font-family: var(--kri-sans);
+  line-height: var(--kri-leading-body);
+}
+
+.inline-title {
+  border-bottom: 1px solid var(--kri-gold);
+  font-family: var(--kri-mincho);
+  font-size: var(--kri-text-display);
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  padding-bottom: var(--kri-space-2);
+}
+
 .markdown-source-view.mod-cm6 .HyperMD-header-2 {
-  border-bottom: 1px solid rgba(201, 162, 39, 0.45);
-  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--kri-gold);
+  padding-bottom: var(--kri-space-1);
 }
 
-/* ——— Code: KRI Mono on cold paper ——— */
-body {
-  --code-background: #EDF2F3;
-  --code-normal: #0E1113;
+.markdown-rendered > p,
+.markdown-rendered > ul,
+.markdown-rendered > ol {
+  max-width: 75ch;
 }
 
-/* ——— Tags: the hanko ——— */
-body {
-  --tag-color: #0B8A7E;
-  --tag-background: rgba(15, 168, 152, 0.10);
-  --tag-background-hover: rgba(15, 168, 152, 0.16);
+/* Links look approachable, and keyboard focus never disappears. */
+a.internal-link,
+a.external-link {
+  color: var(--kri-link);
+  text-decoration-color: var(--kri-border);
+  text-underline-offset: 0.18em;
 }
 
-/* ——— Callouts: one seal per surface ——— */
-body {
-  --callout-note: 190, 21%, 6%;         /* ink */
-  --callout-quote: 46, 68%, 47%;        /* gold */
-  --callout-tip: 174, 84%, 36%;          /* jade — the living */
-  --callout-success: 174, 84%, 36%;
-  --callout-warning: 3, 71%, 50%;       /* crimson — the sacred */
-  --callout-error: 3, 71%, 50%;
+a.internal-link:hover,
+a.external-link:hover {
+  color: var(--kri-link-hover);
+  text-decoration-color: currentColor;
 }
 
-/* ——— Graph view: foxfire colors ——— */
-body {
-  --graph-line: #D7E0E2;
-  --graph-node: #0E1113;
-  --graph-node-unresolved: #8D979A;
-  --graph-node-tag: #0B8A7E;
-  --graph-node-attachment: #C9A227;
-  --graph-node-focused: #C9A227;
+a.internal-link.is-unresolved {
+  text-decoration-style: dotted;
 }
 
-/* ——— Foxfire Bloom: the active tab breathes (5 s sine, gold) ——— */
+:where(a, button, input, select, textarea, .clickable-icon, .workspace-tab-header, .tree-item, .callout-title):focus-visible {
+  border-radius: var(--kri-space-1);
+  outline: 2px solid var(--kri-focus);
+  outline-offset: 3px;
+}
+
+/* Four shared reading-room forms. Their text labels carry the meaning. */
+.callout[data-callout="guide"],
+.callout[data-callout="path"],
+.callout[data-callout="live"],
+.callout[data-callout="archive"] {
+  --callout-accent: var(--kri-text-muted);
+  --callout-fill: var(--kri-surface-alt);
+  background: var(--callout-fill);
+  border: 1px solid var(--kri-border);
+  border-left: 3px solid var(--callout-accent);
+  border-radius: var(--kri-space-2);
+  box-shadow: none;
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.callout[data-callout="guide"] {
+  --callout-accent: var(--kri-callout-guide);
+  --callout-fill: var(--kri-callout-guide-bg);
+}
+
+.callout[data-callout="path"] {
+  --callout-accent: var(--kri-callout-path);
+  --callout-fill: var(--kri-callout-path-bg);
+}
+
+.callout[data-callout="live"] {
+  --callout-accent: var(--kri-callout-live);
+  --callout-fill: var(--kri-callout-live-bg);
+  border-left-width: 4px;
+}
+
+.callout[data-callout="archive"] {
+  --callout-accent: var(--kri-callout-archive);
+  --callout-fill: var(--kri-callout-archive-bg);
+  border-style: dashed;
+  border-left-style: solid;
+}
+
+.callout[data-callout="tip"],
+.callout[data-callout="success"] {
+  --callout-accent: var(--kri-jade);
+}
+
+.callout[data-callout="warning"],
+.callout[data-callout="error"] {
+  --callout-accent: var(--kri-crimson-text);
+}
+
+.callout > .callout-title {
+  color: var(--kri-text);
+  font-weight: 600;
+}
+
+.callout > .callout-title > .callout-title-icon {
+  color: var(--callout-accent, var(--kri-text-muted));
+}
+
+.callout .callout-content {
+  color: var(--kri-text);
+}
+
+.callout.is-collapsible > .callout-title {
+  cursor: pointer;
+}
+
+/* Foxfire Bloom: a quiet active-tab joint, with a static reduced-motion form. */
 .workspace-tab-header.is-active::after {
   content: "";
   position: absolute;
@@ -125,15 +352,89 @@ body {
   right: 20%;
   height: 2px;
   border-radius: 2px;
-  background: #C9A227;
+  background: var(--kri-gold);
   animation: kri-foxfire 5s ease-in-out infinite;
 }
 
 @keyframes kri-foxfire {
-  0%, 100% { box-shadow: 0 0 3px rgba(201, 162, 39, 0.30); opacity: 0.75; }
-  50%      { box-shadow: 0 0 9px rgba(201, 162, 39, 0.65); opacity: 1; }
+  0%, 100% { box-shadow: var(--kri-glow); opacity: 0.75; }
+  50% { box-shadow: var(--kri-glow-strong); opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .workspace-tab-header.is-active::after { animation: none; }
+  .workspace-tab-header.is-active::after {
+    animation: none;
+    box-shadow: var(--kri-glow);
+    opacity: 0.85;
+  }
+
+  .callout,
+  a {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  body,
+  body.theme-dark {
+    --kri-hover: var(--kri-surface-raised);
+    --kri-selection: var(--kri-border);
+    --kri-tag-bg: var(--kri-surface-raised);
+    --kri-tag-bg-hover: var(--kri-border);
+    --kri-callout-guide-bg: var(--kri-surface-alt);
+    --kri-callout-path-bg: var(--kri-surface-alt);
+    --kri-callout-live-bg: var(--kri-surface-alt);
+  }
+}
+
+body.mod-reduced-transparency,
+body.theme-dark.mod-reduced-transparency {
+  --kri-hover: var(--kri-surface-raised);
+  --kri-selection: var(--kri-border);
+  --kri-tag-bg: var(--kri-surface-raised);
+  --kri-tag-bg-hover: var(--kri-border);
+  --kri-callout-guide-bg: var(--kri-surface-alt);
+  --kri-callout-path-bg: var(--kri-surface-alt);
+  --kri-callout-live-bg: var(--kri-surface-alt);
+}
+
+@media (prefers-contrast: more) {
+  body,
+  body.theme-dark {
+    --kri-border: var(--kri-text-muted);
+    --kri-callout-guide-bg: var(--kri-surface-alt);
+    --kri-callout-path-bg: var(--kri-surface-alt);
+    --kri-callout-live-bg: var(--kri-surface-alt);
+  }
+
+  .callout[data-callout="guide"],
+  .callout[data-callout="path"],
+  .callout[data-callout="live"],
+  .callout[data-callout="archive"] {
+    border-width: 2px;
+    border-left-width: 4px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    --kri-text-title-1: 1.5rem;
+    --kri-text-title-2: 1.25rem;
+    --kri-text-display: 2rem;
+  }
+
+  .markdown-preview-sizer {
+    padding-left: var(--kri-space-3);
+    padding-right: var(--kri-space-3);
+  }
+
+  .callout {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .workspace-tab-header.is-active::after {
+    left: 8%;
+    right: 8%;
+  }
 }

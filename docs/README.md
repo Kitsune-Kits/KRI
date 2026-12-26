@@ -16,6 +16,7 @@ never copies). Dates are written in plain text on every surface.
 | A new chat or session, anywhere in the org | [PROJECT-STATUS.md](../PROJECT-STATUS.md) — org-wide state; then the sibling repo's own `PROJECT-STATUS.md` |
 | An agent (Vibe, Claude Code, VS Codium) about to work | [AGENTS.md](../AGENTS.md) — the org operating standard; each repo carries its own rules |
 | New to KRI entirely | [ORG-CONTEXT.md](../ORG-CONTEXT.md) — what the forge is, Cyber Shinto, glossary, pull graph |
+| Browsing the repos in Obsidian | [Home.md](../notes/Home.md): guided paths and the [Forge Map](../notes/Forge%20Map.canvas); [VAULT.md](../notes/VAULT.md) holds setup and folder names |
 | Touching any KRI file, asset, or note | [ORGANIZATION-SYSTEM.md](../ORGANIZATION-SYSTEM.md) — organization canon; consult before creating, naming, moving, or tagging |
 
 ---
@@ -80,7 +81,7 @@ word.
 
 | Path | What lives there |
 |---|---|
-| [`notes/`](../notes) | The Obsidian vault layer over the repos: three laws in [VAULT.md](../notes/VAULT.md) (repos are the truth · one vault over all clones · removable, no glue), front door [Home.md](../notes/Home.md), org digest [Forge Notes.md](../notes/Forge%20Notes.md), task canon [TASKS-DOCTRINE.md](../notes/TASKS-DOCTRINE.md), Kitsune Modern theme in [`theme/`](../notes/theme) |
+| [`notes/`](../notes) | The Obsidian reading room: [Home](../notes/Home.md), [Forge Map](../notes/Forge%20Map.canvas), [guide index](../notes/Forge%20Notes.md), [rooms](../notes/rooms), [guides](../notes/guides), [dated archive](../notes/archive), [task canon](../notes/TASKS-DOCTRINE.md), and [Kitsune Modern theme](../notes/theme); doctrine and folder map in [VAULT.md](../notes/VAULT.md) |
 | [`pocket-forge/`](../pocket-forge) | The ensemble as Managed Agents — the deployable scaffold; keeps its own `README.md` + `PROJECT-STATUS.md` (first live run pending the bench) |
 | [`bench-triage/`](../bench-triage) | Bench session triage tool (own README) |
 | [`tools/`](../tools) | Forge tooling: `git-identity.sh`, `persona-router`, `apple-reminders-mcp`, `vscodium-brand` |
@@ -95,7 +96,7 @@ word.
 - **State:** `PROJECT-STATUS.md` — here and in each repo; the source of truth, read live.
 - **Tasks:** [Forge Tasks.md](../Forge%20Tasks.md) — Git-canonical; status prose stays in PROJECT-STATUS.md.
 - **Decisions:** `decisions/` — immutable ADRs, superseded, never edited.
-- **Vault notes:** link and digest; they never fork repo state.
+- **Vault notes:** link and guide; they never fork repo state.
 
 ---
 
