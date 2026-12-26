@@ -2,7 +2,7 @@
 
 > 🦊 *Coco Sensei — Keeper of the Ledger. One workshop, three readings: pretty, sortable, machine-readable.*
 
-**Source:** Workshop Config v2.4 · effective 2026-11-14 · compiled 2026-12-20. Ratified by the Architect's word; project-specific procurement stays with project pages.
+**Source:** Workshop Config v2.5 · effective 2026-12-25 (equipment-standard addendum over v2.4, 2026-11-14) · compiled 2026-12-25. Ratified by the Architect's word; project-specific procurement stays with project pages. Machine floor: [ADR-0023](../decisions/0023-shop-equipment-standard.md) (Proposed — pending the Architect's word).
 
 **The twins:** [CSV](workshop-setup.csv) for click-to-sort · [JSON](workshop-setup.json) agent-readable database. One source — when one changes, all three change together.
 
@@ -10,8 +10,12 @@
 
 | Machine | Role | Status | Notes |
 | --- | --- | --- | --- |
-| Bambu Lab H2C | Flagship | Active | IDEX + Vortek 6-hotend rack; fully enclosed; ~65 °C actively heated chamber; up to 350 °C — engineering-material capable |
+| Bambu Lab H2C | Flagship | Active | IDEX + Vortek 6-hotend rack; fully enclosed; ~65 °C actively heated chamber; up to 350 °C — engineering-material capable; on-printer 10 W / 40 W laser module |
 | Bambu X2D fleet | Fleet | Incoming | Dual-nozzle mechanical switching; support removal + low-waste multicolor; delivery pending |
+| Bambu Lab R1 | Standalone CO2 laser | Planned purchase | 55 W CO2; 600 × 300 mm bed; $2,499 US; cuts 18 mm walnut / 20 mm acrylic in one pass; clear acrylic, wood, leather, fabric; engraves glass / slate / coated metal; conveyor to 3 m + rotary bundle; CO2 tube is a replaceable consumable; cannot mark bare metal |
+| Formlabs Form 4 | Resin (mSLA) — clear + exotic | Planned purchase | 200 × 125 × 210 mm; 23+ validated resins + Open Material Mode; 98.7% third-party print success; $2,625 basic / $5,461 complete with Wash + Cure; Form 4L deferred unless a part exceeds the Form 4 envelope; no Form 5 announced as of 2026-12-25 — do not wait for one |
+| Pfaff Quilt Expression 725 | Garmenting + fittings | Planned purchase | 730 stitches; 8 in touchscreen; laser guide; AI foot recognition; Stitch Creator; 250 mm workspace; Original IDT dual feed holds webbing up to 1–2 layers; ~£2,999 / ~€3,499 — confirm US dealer price |
+| Industrial walking foot (1245-class) | Load-bearing harness webbing | Pending the Architect's word | Heavy stacks at anchor points; ~$1,100 serviced used; the 725 covers light-to-medium duty only |
 
 ## H2C Nozzle Loadout
 
@@ -108,6 +112,7 @@ Paint + sealant (ventilated) · wet-sanding · **anneal-then-ream** (all heat tr
 | 9 | Teal insert finish — Translucent Teal (glossy) confirmed; matte teal not verified; translucent edge-lit inserts proposed |
 | 10 | Armory — mobile home proposal: BaBo transport box carrying the torx rail, flat-/button-head stock, heat-sets |
 | 11 | H2C riser design (Engine) — geometry gate: scale drawing before any CAD; all dimensions from measurement, never memory |
+| 12 | Industrial walking-foot machine (1245-class) for load-bearing harness webbing — the 725's IDT holds 1–2 layers only |
 
 ---
-*Generated from Workshop Config v2.4 by 🦊 Coco Sensei, Keeper of the Ledger · Kitsune Research Industries*
+*Generated from Workshop Config v2.5 by 🦊 Coco Sensei, Keeper of the Ledger · Kitsune Research Industries*
