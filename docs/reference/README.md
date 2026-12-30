@@ -2,11 +2,11 @@
 
 > 🦊 *Coco Sensei — the front door for agents. Few files, each excellent; one canonical dataset, three views.*
 
-This shelf holds the Bambu PLA color reference in three forms, all generated from the same four official Bambu Lab hex-code tables (saved by the Architect 2026-12-05):
+This shelf holds the Bambu PLA color reference in three forms, all generated from the same six official Bambu Lab hex-code tables (saved by the Architect 2026-12-05 and 2026-12-30):
 
 | File | Meant for | What it gives you |
 |---|---|---|
-| `bambu-pla-colors.json` | **Agents / code (canonical data)** | 78 structured records with an embedded schema (`fields`), `families`, `sources`, and `method` |
+| `bambu-pla-colors.json` | **Agents / code (canonical data)** | 88 structured records with an embedded schema (`fields`), `families`, `sources`, and `method` |
 | `bambu-pla-colors.csv` | Humans who want to sort | GitHub renders it as a sortable, searchable table — click any column header |
 | `bambu-pla-colors.md` | Humans who want to look | Swatches, collapsible hue families, hue-sorted rows, provenance |
 
