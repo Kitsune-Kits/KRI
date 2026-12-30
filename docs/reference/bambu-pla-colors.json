@@ -1,34 +1,59 @@
 {
   "name": "bambu-pla-colors",
-  "version": 1,
-  "updated": "2026-12-20",
-  "description": "Agent-readable database of Bambu Lab PLA filament colors, ordered by HSV hue. 78 colors from the four official Bambu Lab hex-code tables saved by the Architect on 2026-12-05. Maintained by KRI (Nui: color; Coco: agent access).",
-  "scope": "PLA Basic (30), PLA Matte (25), PLA Translucent (10), PLA Silk+ (13). No other lines; no measured substitutions - every hex is Bambu's own published value.",
+  "version": 1.1,
+  "updated": "2026-12-30",
+  "history": [
+    {
+      "date": "2026-12-20",
+      "change": "Initial database: PLA Basic, PLA Matte, PLA Translucent, PLA Silk+ (78 colors)"
+    },
+    {
+      "date": "2026-12-30",
+      "change": "Added PLA Wood (6) and PLA Galaxy (4) from the Architect's saved tables; total 88 colors"
+    }
+  ],
+  "description": "Agent-readable database of Bambu Lab PLA filament colors, ordered by HSV hue. 88 colors from the six official Bambu Lab hex-code tables saved by the Architect (2026-12-05 and 2026-12-30). Maintained by KRI (Nui: color; Coco: agent access).",
+  "scope": "PLA Basic (30), PLA Matte (25), PLA Translucent (10), PLA Silk+ (13), PLA Wood (6), PLA Galaxy (4). No other lines; no measured substitutions - every hex is Bambu's own published value.",
   "sources": [
     {
       "line": "PLA Basic",
-      "url": "https://store.bblcdn.com/s7/default/1084369ef84345bbaa5d704a492954e0/Bambu_PLA_Basic_Hex_Code.pdf"
+      "url": "https://store.bblcdn.com/s7/default/1084369ef84345bbaa5d704a492954e0/Bambu_PLA_Basic_Hex_Code.pdf",
+      "saved_by_architect": "2026-12-05"
     },
     {
       "line": "PLA Matte",
-      "url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_Hex_Code.pdf?v=1745547424"
+      "url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_Hex_Code.pdf?v=1745547424",
+      "saved_by_architect": "2026-12-05"
     },
     {
       "line": "PLA Translucent",
-      "url": "https://store.bblcdn.com/s7/default/6ca923cd4e3242448324c63505e91dad/PLA_Translucent_Hex_Code_Table.pdf"
+      "url": "https://store.bblcdn.com/s7/default/6ca923cd4e3242448324c63505e91dad/PLA_Translucent_Hex_Code_Table.pdf",
+      "saved_by_architect": "2026-12-05"
     },
     {
       "line": "PLA Silk+",
-      "url": "https://store.bblcdn.com/s7/default/8aaeedf46e504db4afa2fc13cfbfae0a/PLA_Silk_Upgrade_Hex_Code_Table.pdf"
+      "url": "https://store.bblcdn.com/s7/default/8aaeedf46e504db4afa2fc13cfbfae0a/PLA_Silk_Upgrade_Hex_Code_Table.pdf",
+      "saved_by_architect": "2026-12-05"
+    },
+    {
+      "line": "PLA Wood",
+      "url": "https://store.bblcdn.com/s7/default/312a35d5cdce4fc5a76692955b493a82/PLA_Wood_Hex_Code_Table.pdf",
+      "saved_by_architect": "2026-12-30"
+    },
+    {
+      "line": "PLA Galaxy",
+      "url": "https://store.bblcdn.com/s7/default/dcb05d280a474fb095adfee359c13574/PLA_Galaxy_Hex_Code_Table.pdf",
+      "saved_by_architect": "2026-12-30"
     }
   ],
   "method": {
     "hsv": "h_deg, s_pct, v_pct computed from the published hex with the standard RGB -> HSV transform",
     "neutrals": "saturation <= 8% carries no meaningful hue; h_deg is null and the color sits in the Neutrals family",
-    "families": "Family boundaries are a KRI reading aid, not a Bambu classification"
+    "families": "Family boundaries are a KRI reading aid, not a Bambu classification",
+    "note": "PLA Wood Clay Brown uses the Architect's saved 2026-12-30 table value #998F11 (the older bblcdn copy lists #995F11); the Architect's copy wins. Galaxy names carry Bambu's shimmer notes in the source PDF; short names are used here."
   },
   "fields": {
-    "line": "Filament line short name: Basic | Matte | Translucent | Silk+",
+    "line": "Filament line short name: Basic | Matte | Translucent | Silk+ | Wood | Galaxy",
     "name": "Bambu's official color name",
     "hex": "Published hex color, uppercase, with leading #",
     "rgb": "Same color as integer r/g/b (0-255), for direct use in code",
@@ -47,17 +72,17 @@
     {
       "name": "Orange & Brown",
       "hue_range": "H 10-45 deg",
-      "count": 18
+      "count": 23
     },
     {
       "name": "Yellow & Gold",
       "hue_range": "H 45-60 deg",
-      "count": 4
+      "count": 6
     },
     {
       "name": "Green",
       "hue_range": "H 60-170 deg",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Teal & Cyan",
@@ -67,12 +92,12 @@
     {
       "name": "Blue",
       "hue_range": "H 195-250 deg",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Purple",
       "hue_range": "H 250-290 deg",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Pink & Magenta",
@@ -205,6 +230,36 @@
       "v_pct": 73,
       "family": "Red & Rose",
       "source": "PLA Matte"
+    },
+    {
+      "line": "Wood",
+      "name": "Rosewood",
+      "hex": "#4C241C",
+      "rgb": {
+        "r": 76,
+        "g": 36,
+        "b": 28
+      },
+      "h_deg": 10,
+      "s_pct": 63,
+      "v_pct": 30,
+      "family": "Orange & Brown",
+      "source": "PLA Wood"
+    },
+    {
+      "line": "Galaxy",
+      "name": "Brown",
+      "hex": "#684A43",
+      "rgb": {
+        "r": 104,
+        "g": 74,
+        "b": 67
+      },
+      "h_deg": 11.4,
+      "s_pct": 36,
+      "v_pct": 41,
+      "family": "Orange & Brown",
+      "source": "PLA Galaxy"
     },
     {
       "line": "Basic",
@@ -402,6 +457,36 @@
       "source": "PLA Basic"
     },
     {
+      "line": "Wood",
+      "name": "Ochre Yellow",
+      "hex": "#C98935",
+      "rgb": {
+        "r": 201,
+        "g": 137,
+        "b": 53
+      },
+      "h_deg": 34.1,
+      "s_pct": 74,
+      "v_pct": 79,
+      "family": "Orange & Brown",
+      "source": "PLA Wood"
+    },
+    {
+      "line": "Wood",
+      "name": "Black Walnut",
+      "hex": "#4F3F24",
+      "rgb": {
+        "r": 79,
+        "g": 63,
+        "b": 36
+      },
+      "h_deg": 37.7,
+      "s_pct": 54,
+      "v_pct": 31,
+      "family": "Orange & Brown",
+      "source": "PLA Wood"
+    },
+    {
       "line": "Silk+",
       "name": "Gold",
       "hex": "#F4A925",
@@ -445,6 +530,21 @@
       "v_pct": 89,
       "family": "Orange & Brown",
       "source": "PLA Basic"
+    },
+    {
+      "line": "Wood",
+      "name": "Classic Birch",
+      "hex": "#918669",
+      "rgb": {
+        "r": 145,
+        "g": 134,
+        "b": 105
+      },
+      "h_deg": 43.5,
+      "s_pct": 28,
+      "v_pct": 57,
+      "family": "Orange & Brown",
+      "source": "PLA Wood"
     },
     {
       "line": "Matte",
@@ -492,6 +592,21 @@
       "source": "PLA Basic"
     },
     {
+      "line": "Wood",
+      "name": "White Oak",
+      "hex": "#D6CCA3",
+      "rgb": {
+        "r": 214,
+        "g": 204,
+        "b": 163
+      },
+      "h_deg": 48.2,
+      "s_pct": 24,
+      "v_pct": 84,
+      "family": "Yellow & Gold",
+      "source": "PLA Wood"
+    },
+    {
       "line": "Matte",
       "name": "Lemon Yellow",
       "hex": "#F7D959",
@@ -520,6 +635,21 @@
       "v_pct": 52,
       "family": "Yellow & Gold",
       "source": "PLA Basic"
+    },
+    {
+      "line": "Wood",
+      "name": "Clay Brown",
+      "hex": "#998F11",
+      "rgb": {
+        "r": 153,
+        "g": 143,
+        "b": 17
+      },
+      "h_deg": 55.6,
+      "s_pct": 89,
+      "v_pct": 60,
+      "family": "Yellow & Gold",
+      "source": "PLA Wood"
     },
     {
       "line": "Basic",
@@ -670,6 +800,21 @@
       "v_pct": 86,
       "family": "Green",
       "source": "PLA Silk+"
+    },
+    {
+      "line": "Galaxy",
+      "name": "Green",
+      "hex": "#3B665E",
+      "rgb": {
+        "r": 59,
+        "g": 102,
+        "b": 94
+      },
+      "h_deg": 168.8,
+      "s_pct": 42,
+      "v_pct": 40,
+      "family": "Green",
+      "source": "PLA Galaxy"
     },
     {
       "line": "Translucent",
@@ -882,6 +1027,21 @@
       "source": "PLA Basic"
     },
     {
+      "line": "Galaxy",
+      "name": "Nebulae",
+      "hex": "#424379",
+      "rgb": {
+        "r": 66,
+        "g": 67,
+        "b": 121
+      },
+      "h_deg": 238.9,
+      "s_pct": 45,
+      "v_pct": 47,
+      "family": "Blue",
+      "source": "PLA Galaxy"
+    },
+    {
       "line": "Basic",
       "name": "Purple",
       "hex": "#5E43B7",
@@ -940,6 +1100,21 @@
       "v_pct": 83,
       "family": "Purple",
       "source": "PLA Matte"
+    },
+    {
+      "line": "Galaxy",
+      "name": "Purple",
+      "hex": "#594177",
+      "rgb": {
+        "r": 89,
+        "g": 65,
+        "b": 119
+      },
+      "h_deg": 266.7,
+      "s_pct": 45,
+      "v_pct": 47,
+      "family": "Purple",
+      "source": "PLA Galaxy"
     },
     {
       "line": "Basic",
