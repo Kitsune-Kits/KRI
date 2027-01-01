@@ -1,6 +1,6 @@
-# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
+successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
 
-Status: ratified 2027-01-01 by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
+Status: ratified 2027-01-01, amended 2027-01-01 with finishing/adhesive/hotend additions by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
 
 ## 1. Spare-part dimensions (driving the drawer heights)
 
@@ -22,18 +22,29 @@ Dimensions are packaging sizes from authorized reseller listings (3D Printer Gea
 | Chamber Heat Circulation Fan | — | 120 × 90 × 120 mm | 90 (sits exactly on the 90 edge) |
 | Air Filter (H2) | FAC116 | 155 × 78 × 268 mm | 90 (stored flat, 78 mm) |
 | Chamber Exhaust Fan | FAF017 | 125 × 94 × 130 mm | **fits no drawer** (min dimension 94 mm > 90) |
+| Bambu Hotend H2/P2S (standard flow) | FAH026/FAH059 class | 60 × 60 × 30 mm (hotend cartridge class) | 30 |
+| H2C Induction Hotend, right | — | 60 × 60 × 30 mm | 30 |
+| Glue Stick for Build Plate | — | 105 × 55 × 33 mm | 60 |
+| Mag-Alloy Scraper | — | 200 × 88 × 40 mm | 60 |
+| Liquid Glue for Build Plate | — | bottle, dims unpublished; budget 90 | 90 (verify on arrival) |
+| Print Finishing Kit | — | tool-kit box, dims unpublished; budget 90 | 90 (verify on arrival) |
 
 ## 2. Drawer assignments (top to bottom, by frequency of use)
 
 1. **H2 printer stacker (H2D / H2C)**
 2. **30 mono** — consumables: silicone socks, filament cutters, flow blockers, nozzle cleaning sponges, PTFE tubes
-3. **60 mono** — nozzle wiping pads
-4. **60 dual** — Cooling Fan for Hotend + MC Board Fan (both 105 × 55 × 33 mm, one per side)
-5. **60 mono** — Part Cooling Fan (137 × 100 × 56 mm)
-6. **60 mono** — Hotend Heating Assembly (right side)
-7. **90 mono** — Induction Heating Assembly, right (verify actual height on arrival; re-slot if under 90)
-8. **90 mono** — Chamber Heat Circulation Fan
-9. **90 mono** — Air Filter (stored flat)
+3. **30 slot** — spare hotends: Bambu Hotend H2/P2S (standard flow) + H2C Induction Hotend right (both 60 × 60 × 30 mm, one per slot)
+4. **60 mono** — nozzle wiping pads
+5. **60 dual** — Cooling Fan for Hotend + MC Board Fan (both 105 × 55 × 33 mm, one per side)
+6. **60 mono** — Part Cooling Fan (137 × 100 × 56 mm)
+7. **60 mono** — Hotend Heating Assembly (right side)
+8. **60 mono** — Glue Stick for Build Plate (105 × 55 × 33 mm)
+9. **60 mono** — Mag-Alloy Scraper (200 × 88 × 40 mm, lies flat)
+10. **90 mono** — Induction Heating Assembly, right (verify actual height on arrival; re-slot if under 90)
+11. **90 mono** — Chamber Heat Circulation Fan
+12. **90 mono** — Air Filter (stored flat)
+13. **90 mono** — Liquid Glue for Build Plate (bottle; verify on arrival)
+14. **90 mono** — Print Finishing Kit (tool-kit box; verify on arrival)
 
 ## 3. Notes
 
