@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: ad09c02a54b112fa766e775336ca23c78df4993e)successfully downloaded text file (SHA: 059298a29d5b3f520467a6c93787a1e95626e248)# Documentation Map — the KRI hub
+successfully downloaded text file (SHA: e08de2971e9597183a9f66c9a41de915f6901b23)successfully downloaded text file (SHA: ad09c02a54b112fa766e775336ca23c78df4993e)successfully downloaded text file (SHA: 059298a29d5b3f520467a6c93787a1e95626e248)# Documentation Map — the KRI hub
 
 > *Few documents, each excellent.* The hub holds no product code; it holds
 > the org's shared paper. This page maps every shelf, so nothing has to be
@@ -49,7 +49,7 @@ never copies). Dates are written in plain text on every surface.
 | Path | What lives there |
 |---|---|
 | [`decisions/`](decisions) | The decision log — ADRs (convention below) |
-| [`infra/`](infra) | [CI-RUNNERS.md](infra/CI-RUNNERS.md) — the self-hosted GitLab group runner runbook (mirror era; the archive review decides its successor posture); [ALWAYS-CARRIED-STORAGE-KIT.md](infra/ALWAYS-CARRIED-STORAGE-KIT.md) — storage/NAS recommendations; [AMS-TOWER-DRAWER-PLAN.md](infra/AMS-TOWER-DRAWER-PLAN.md) — Babo AMS tower drawer layout; [H2-TOWER-DRAWER-PLAN.md](infra/H2-TOWER-DRAWER-PLAN.md) — H2 3D-printing tower drawer layout |
+| [`infra/`](infra) | [CI-RUNNERS.md](infra/CI-RUNNERS.md) — the self-hosted GitLab group runner runbook (mirror era; the archive review decides its successor posture); [ALWAYS-CARRIED-STORAGE-KIT.md](infra/ALWAYS-CARRIED-STORAGE-KIT.md) — storage/NAS recommendations; [AMS-TOWER-DRAWER-PLAN.md](infra/AMS-TOWER-DRAWER-PLAN.md) — Babo AMS tower drawer layout; [H2-TOWER-DRAWER-PLAN.md](infra/H2-TOWER-DRAWER-PLAN.md) — H2 3D-printing tower drawer layout; [WORKSHOP-TOWER-OVERVIEW.md](infra/WORKSHOP-TOWER-OVERVIEW.md) — top-level map of the BaBo storage towers incl. the H-series plate module |
 | [`lessons/`](lessons) | [hardware-bringup.md](lessons/hardware-bringup.md) — bench lessons that generalize across repos |
 | [`reference/`](reference) | [bambu-pla-colors.md](reference/bambu-pla-colors.md) — Bambu PLA colors by HSV hue · [CSV](reference/bambu-pla-colors.csv) click-to-sort · [JSON](reference/bambu-pla-colors.json) agent database ([schema & queries](reference/README.md)) | · [iphone-camera-look.md](reference/iphone-camera-look.md) — the ratified stock-iOS KRI camera look (Film texture + grain, scene-dependent slider law)
 | [`reference/`](reference) | [workshop-setup.md](reference/workshop-setup.md) — KRI fabrication workshop record (Workshop Config v2.4): machines, nozzles, AMS, BaBo towers, Silo sample library · [CSV twin](reference/workshop-setup.csv) for click-to-sort · [JSON](reference/workshop-setup.json) agent database |
