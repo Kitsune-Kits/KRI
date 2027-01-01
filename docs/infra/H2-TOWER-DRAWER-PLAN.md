@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: 9d7017b6b1ead99f015fd4b1f1b93a4997a5f4ea)successfully downloaded text file (SHA: 4e63cd1403f5f28de117373c94e129366e1ecc37)successfully downloaded text file (SHA: b3f002d22a29e600938520168d67aa9b4121bbd4)successfully downloaded text file (SHA: 5d0616a1198d150136b4455abcf7d3d6f8a3a17a)successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
+successfully downloaded text file (SHA: be81f7eb0bc6fb834dbfa2b6c3faf48222166914)successfully downloaded text file (SHA: 9d7017b6b1ead99f015fd4b1f1b93a4997a5f4ea)successfully downloaded text file (SHA: 4e63cd1403f5f28de117373c94e129366e1ecc37)successfully downloaded text file (SHA: b3f002d22a29e600938520168d67aa9b4121bbd4)successfully downloaded text file (SHA: 5d0616a1198d150136b4455abcf7d3d6f8a3a17a)successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
 
 Status: ratified 2027-01-01, amended 2027-01-01: hotend area consolidated into a per-side 30 dual (socks left-only on the H2C); liquid glue + glue sticks (3 sticks / 2 bottles), scraper, and finishing-kit contents moved into the daily 30 drawer; dimensions read as unpacked part sizes on the BaBo 30 mm / Gridfinity 41.5 mm insert basis (custom Babo inserts) by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
 
@@ -38,10 +38,9 @@ Insert basis: BaBo original system grid is 8×7 units of 30 × 30 mm per drawer 
    - **Right:** right hotend (H2C Induction Hotend right) + right Hotend Heating Assembly (FAH029) + wiping pads/sponges as stocked
 4. **30 dual** — small fans: Cooling Fan for Hotend + MC Board Fan (1×1 unit each)
 5. **60 mono** — Part Cooling Fan
-6. **60 mono** — Chamber Exhaust Fan (unpacked; verify — packaging was 130 mm, part should not be)
-7. **60 mono** — Chamber Heat Circulation Fan (verify)
-8. **90 mono** — Induction Heating Assembly, right (verify)
-9. **90 mono** — Air Filter
+6. **60 dual** — chamber fans: Chamber Exhaust Fan (unpacked; verify — packaging was 130 mm, part should not be) + Chamber Heat Circulation Fan (verify)
+7. **90 mono** — Induction Heating Assembly, right (verify)
+8. **90 mono** — Air Filter
 
 ## 3. Notes
 
