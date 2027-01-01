@@ -1,6 +1,6 @@
-successfully downloaded text file (SHA: 5d0616a1198d150136b4455abcf7d3d6f8a3a17a)successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
+successfully downloaded text file (SHA: b3f002d22a29e600938520168d67aa9b4121bbd4)successfully downloaded text file (SHA: 5d0616a1198d150136b4455abcf7d3d6f8a3a17a)successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
 
-Status: ratified 2027-01-01, amended 2027-01-01 with finishing/adhesive/hotend additions; wiping pads moved to spares drawer; dimensions read as unpacked part sizes on the BaBo 30 mm / Gridfinity 41.5 mm insert basis (custom Babo inserts) by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
+Status: ratified 2027-01-01, amended 2027-01-01: hotend area consolidated into a per-side 30 dual (socks left-only on the H2C); dimensions read as unpacked part sizes on the BaBo 30 mm / Gridfinity 41.5 mm insert basis (custom Babo inserts) by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
 
 ## 1. Spare-part dimensions (driving the drawer heights)
 
@@ -34,22 +34,23 @@ Insert basis: BaBo original system grid is 8×7 units of 30 × 30 mm per drawer 
 ## 2. Drawer assignments (top to bottom, by frequency of use)
 
 1. **H2 printer stacker (H2D / H2C)**
-2. **30 mono** — consumables: silicone socks, filament cutters, flow blockers, nozzle cleaning sponges, PTFE tubes
-3. **30 slot** — spare hotends: Bambu Hotend H2/P2S (standard flow) + H2C Induction Hotend right
+2. **30 mono** — consumables: filament cutters, PTFE tubes
+3. **30 dual — hotend area, one side per drawer:**
+   - **Left:** left hotend(s) + left Hotend Heating Assembly + **silicone socks (left only — the sock only fits the left side of the H2C)** + nozzle wiping pads + nozzle cleaning sponges + flow blockers
+   - **Right:** right hotend (H2C Induction Hotend right) + right Hotend Heating Assembly (FAH029) + wiping pads/sponges as stocked
 4. **30 dual** — small fans: Cooling Fan for Hotend + MC Board Fan (1×1 unit each)
 5. **60 mono** — Part Cooling Fan
-6. **60 dual** — Hotend Heating Assembly (right) + nozzle wiping pads (spares drawer)
-7. **60 mono** — Glue Stick for Build Plate
-8. **60 mono** — Mag-Alloy Scraper
-9. **60 mono** — Chamber Exhaust Fan (unpacked; verify — packaging was 130 mm, part should not be)
-10. **60 mono** — Chamber Heat Circulation Fan (verify)
-11. **90 mono** — Induction Heating Assembly, right (verify)
-12. **90 mono** — Air Filter
-13. **90 mono** — Liquid Glue for Build Plate (verify)
-14. **90 mono** — Print Finishing Kit (verify)
+6. **60 mono** — Glue Stick for Build Plate
+7. **60 mono** — Mag-Alloy Scraper
+8. **60 mono** — Chamber Exhaust Fan (unpacked; verify — packaging was 130 mm, part should not be)
+9. **60 mono** — Chamber Heat Circulation Fan (verify)
+10. **90 mono** — Induction Heating Assembly, right (verify)
+11. **90 mono** — Air Filter
+12. **90 mono** — Liquid Glue for Build Plate (verify)
+13. **90 mono** — Print Finishing Kit (verify)
 
 ## 3. Notes
 
 - **Chamber Exhaust Fan:** the 125 × 94 × 130 mm figure is packaging; the unpacked fan is estimated to fit a 60 mm drawer. Verify before printing the insert.
-- Left/right hotend assemblies are not interchangeable (FAH028 left vs FAH029 right); if stocking both, give each its own 60 mono or a 60 dual.
+- Left/right hotend parts are not interchangeable (FAH028 left vs FAH029 right) — hence the per-side hotend-area drawers. The silicone sock only fits the left side of the H2C, so socks live in the left drawer only.
 - Consumables (socks, cutters, blockers, sponges, tubes) are shared across H2D and H2C.
