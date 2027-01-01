@@ -1,19 +1,21 @@
-# AMS Tower Drawer Plan — Babo Tower (2× AMS 2 Pro + 1× AMS HT)
+successfully downloaded text file (SHA: 4b15275b8954fc6fc114483cf8b0c18e30493ebe)# AMS Tower Drawer Plan — Babo Tower (2× AMS 2 Pro + 1× AMS HT)
 
-Status: ratified 2027-01-01 by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
+Status: ratified 2027-01-01 by the Architect's word, from the Pocket Forge session; refined 2027-01-01 with unpacked part estimates on the BaBo 30 mm / Gridfinity 41.5 mm insert basis (custom Babo inserts). GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
 
 ## 1. Spare-part dimensions (driving the drawer heights)
 
-| Part | SKU | Footprint | Height | Source |
+| Part | SKU | Published packaging | Unpacked estimate (BaBo/Gridfinity insert basis) | Drawer class |
 |---|---|---|---|---|
-| Feeder Unit | SAA035 | 100 × 135 mm | 45 mm | authorized reseller listings |
-| Internal Hub Unit | SAA038-V1 | 100 × 135 mm | 45 mm | authorized reseller listings |
-| Heating Unit (Slot 1 & 2) | SAA039 | 172 × 162 mm | 47 mm | authorized reseller listings |
-| Molecular Sieve Desiccant | SAA063 | 100 × 135 mm pouch | ~45 mm boxed, ~10–15 mm flat | Bambu Lab store packaging spec |
-| PTFE Tubes (AMS internal) | — | 4 mm OD / 2.5 mm ID, coiled | ~10–15 mm | Bambu Lab wiki |
-| 6-pin Bus Cable (AMS 2 Pro / HT) | CAB002-N | 1100 mm, coiled | ~20–25 mm | Bambu Lab store / resellers |
+| Feeder Unit | SAA035 | 100 × 135 × 45 mm | ~3×3 BaBo units (~90 × 90 mm) × ~35 mm tall | 60 (verify) |
+| Internal Hub Unit | SAA038-V1 | 100 × 135 × 45 mm | ~3×3 units × ~35 mm tall | 60 (verify) |
+| Heating Unit (Slot 1 & 2) | SAA039 | 172 × 162 × 47 mm | ~5×4 units (~150 × 120 mm) × ~40 mm tall; too wide for half a dual | 60 (verify) |
+| Molecular Sieve Desiccant | SAA063 | 100 × 135 × ~45 mm boxed | pouch flat ~10–15 mm | 30 |
+| PTFE Tubes (AMS internal) | — | coiled, 4 mm OD / 2.5 mm ID | BaBo PTFE insert = 6 mm tall each, 5 stack per 30 mm drawer | 30 |
+| 6-pin Bus Cable (AMS 2 Pro / HT) | CAB002-N | 1100 mm, coiled | coils to ~20–25 mm tall | 30 |
+| Filament Swatch Book | MakerWorld #468999 | — | closed ~10–15 mm thick | 30 slot |
+| Easyspooler Babo insert | — | — | insert-sized, budget 60 | 60 |
 
-No part fits a 30 mm drawer except the tubes, cable, and desiccant stored flat. All module spares need 60 mm.
+Insert basis: BaBo grid is 8×7 units of 30 × 30 mm per drawer module; inserts sized in whole units. All unpacked figures are estimates for insert cutting — verify against the physical part before printing inserts. Module spares stay in 60 mm drawers even unpacked; only tubes, cable, desiccant, and the swatch book fit 30.
 
 ## 2. Drawer assignments (top to bottom, by frequency of use)
 
@@ -23,8 +25,8 @@ No part fits a 30 mm drawer except the tubes, cable, and desiccant stored flat. 
 4. **30 mono** — 6-pin bus cable + AMS tools
 5. **60 mono** — Easyspooler Babo insert
 6. **AMS 2 Pro stacker 1**
-7. **60 dual** — Feeder Unit + Internal Hub Unit (one per side; both 100 × 135 × 45 mm)
-8. **60 mono** — Heating Unit (172 × 162 × 47 mm; too wide for half a dual)
+7. **60 dual** — Feeder Unit + Internal Hub Unit (one per side; unpacked ~90 × 90 × 35 mm, verify)
+8. **60 mono** — Heating Unit (unpacked ~150 × 120 × 40 mm; too wide for half a dual, verify)
 9. **AMS 2 Pro stacker 2**
 10. **60 dual** — Feeder Unit + Internal Hub Unit (stacker 2)
 11. **60 mono** — Heating Unit (stacker 2)
