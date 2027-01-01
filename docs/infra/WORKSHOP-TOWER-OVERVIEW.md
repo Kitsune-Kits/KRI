@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: 75f5a9afbdc1be02dc79863d27623bb76963e0f2)successfully downloaded text file (SHA: c356f569e3d3389205cba2ef4e313f2418d38bf3)# Workshop Tower Organization — Overview
+successfully downloaded text file (SHA: 1537a7bf29754226e3b1ec514e55baf2f8b6b811)successfully downloaded text file (SHA: 75f5a9afbdc1be02dc79863d27623bb76963e0f2)successfully downloaded text file (SHA: c356f569e3d3389205cba2ef4e313f2418d38bf3)# Workshop Tower Organization — Overview
 
 Status: ratified 2027-01-01 by the Architect's word, from the Pocket Forge session. GitHub is canonical. This is the top-level map of the forge's BaBo storage towers; per-tower drawer layouts live in their own docs (linked below).
 
@@ -25,11 +25,11 @@ Full layout: [AMS-TOWER-DRAWER-PLAN.md](AMS-TOWER-DRAWER-PLAN.md). Top to bottom
 Full layout: [H2-TOWER-DRAWER-PLAN.md](H2-TOWER-DRAWER-PLAN.md). Top to bottom, by frequency of use:
 
 1. H2 printer stacker
-2. 30 mono — daily drawer: cutters, PTFE tubes, liquid glue, scraper (flat), print-finishing kit contents
+2. 30 mono — daily drawer: cutters, PTFE tubes, scraper (flat), print-finishing kit contents, adhesives (3× glue stick + 2× liquid glue)
 3. 30 dual — hotend area, per side: left = left hotend + left heating assembly + silicone socks (left-only on H2C) + wiping pads/sponges/flow blockers; right = H2C induction hotend right + FAH029
 4. 30 dual — small fans (hotend cooling + MC board)
-5. 60 mono — part cooling fan · 6. 60 mono — glue stick · 7. 60 mono — chamber exhaust fan · 8. 60 mono — chamber heat circulation fan
-9. 90 mono — induction heating assembly right · 10. 90 mono — air filter
+5. 60 mono — part cooling fan · 6. 60 mono — chamber exhaust fan · 7. 60 mono — chamber heat circulation fan
+8. 90 mono — induction heating assembly right · 9. 90 mono — air filter
 
 ### Build plates — H-series plate module
 

@@ -1,6 +1,6 @@
-successfully downloaded text file (SHA: 4e63cd1403f5f28de117373c94e129366e1ecc37)successfully downloaded text file (SHA: b3f002d22a29e600938520168d67aa9b4121bbd4)successfully downloaded text file (SHA: 5d0616a1198d150136b4455abcf7d3d6f8a3a17a)successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
+successfully downloaded text file (SHA: 9d7017b6b1ead99f015fd4b1f1b93a4997a5f4ea)successfully downloaded text file (SHA: 4e63cd1403f5f28de117373c94e129366e1ecc37)successfully downloaded text file (SHA: b3f002d22a29e600938520168d67aa9b4121bbd4)successfully downloaded text file (SHA: 5d0616a1198d150136b4455abcf7d3d6f8a3a17a)successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
 
-Status: ratified 2027-01-01, amended 2027-01-01: hotend area consolidated into a per-side 30 dual (socks left-only on the H2C); liquid glue, scraper, and finishing-kit contents moved into the daily 30 drawer; dimensions read as unpacked part sizes on the BaBo 30 mm / Gridfinity 41.5 mm insert basis (custom Babo inserts) by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
+Status: ratified 2027-01-01, amended 2027-01-01: hotend area consolidated into a per-side 30 dual (socks left-only on the H2C); liquid glue + glue sticks (3 sticks / 2 bottles), scraper, and finishing-kit contents moved into the daily 30 drawer; dimensions read as unpacked part sizes on the BaBo 30 mm / Gridfinity 41.5 mm insert basis (custom Babo inserts) by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
 
 ## 1. Spare-part dimensions (driving the drawer heights)
 
@@ -20,7 +20,7 @@ Dimensions are treated as **unpacked part dimensions** (not packaging): the towe
 | Cooling Fan for Hotend (H2) | FAH047 | 105 × 54 × 33 mm | small 40 mm fan, 1×1 unit, ~half unit tall | 30 |
 | MC Board Fan (H2) | FAF015 | 105 × 55 × 33 mm | small 40 mm fan, 1×1 unit, ~half unit tall | 30 |
 | Part Cooling Fan (H2) | FAF020 | 137 × 100 × 56 mm | blower ~2×2 units (60 × 60 mm), ~1 unit tall | 60 |
-| Glue Stick for Build Plate | — | 105 × 55 × 33 mm | ~3×1 units lying, just over 1 unit tall | 60 |
+| Glue Stick for Build Plate | — | 105 × 55 × 33 mm | lies flat in the daily 30; stock 3 | 30 |
 | Mag-Alloy Scraper | — | 200 × 88 × 40 mm | ~6×2 units (180 × 60 mm) lying flat, ~1 unit tall | 60 |
 | Chamber Exhaust Fan | FAF017 | 125 × 94 × 130 mm | fan itself ~4×4 units (~120 mm) × ~40 mm tall; packaging, not the part, was the blocker | 60 (verify) |
 | Chamber Heat Circulation Fan | — | 120 × 90 × 120 mm | 12 W fan ~3×3 units (~90 mm) × ~25 mm tall | 60 (verify) |
@@ -32,17 +32,16 @@ Insert basis: BaBo original system grid is 8×7 units of 30 × 30 mm per drawer 
 ## 2. Drawer assignments (top to bottom, by frequency of use)
 
 1. **H2 printer stacker (H2D / H2C)**
-2. **30 mono — daily drawer:** filament cutters, PTFE tubes, liquid glue, mag-alloy scraper (lies flat), and the contents of the print finishing kit distributed here
+2. **30 mono — daily drawer:** filament cutters, PTFE tubes, mag-alloy scraper (lies flat), print-finishing kit contents, and adhesives — **3× glue sticks + 2× liquid glue bottles** (working stock)
 3. **30 dual — hotend area, one side per drawer:**
    - **Left:** left hotend(s) + left Hotend Heating Assembly + **silicone socks (left only — the sock only fits the left side of the H2C)** + nozzle wiping pads + nozzle cleaning sponges + flow blockers
    - **Right:** right hotend (H2C Induction Hotend right) + right Hotend Heating Assembly (FAH029) + wiping pads/sponges as stocked
 4. **30 dual** — small fans: Cooling Fan for Hotend + MC Board Fan (1×1 unit each)
 5. **60 mono** — Part Cooling Fan
-6. **60 mono** — Glue Stick for Build Plate
-7. **60 mono** — Chamber Exhaust Fan (unpacked; verify — packaging was 130 mm, part should not be)
-8. **60 mono** — Chamber Heat Circulation Fan (verify)
-9. **90 mono** — Induction Heating Assembly, right (verify)
-10. **90 mono** — Air Filter
+6. **60 mono** — Chamber Exhaust Fan (unpacked; verify — packaging was 130 mm, part should not be)
+7. **60 mono** — Chamber Heat Circulation Fan (verify)
+8. **90 mono** — Induction Heating Assembly, right (verify)
+9. **90 mono** — Air Filter
 
 ## 3. Notes
 
