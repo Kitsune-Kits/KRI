@@ -1,10 +1,10 @@
-successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
+successfully downloaded text file (SHA: b637140d6fbdfa3aa444313738e66cb447c18cec)successfully downloaded text file (SHA: a178ddcb339b2e3e4b174889af8a07efe33b0d6f)# H2 Tower Drawer Plan — 3D Printing Tower (H2D / H2C spares)
 
-Status: ratified 2027-01-01, amended 2027-01-01 with finishing/adhesive/hotend additions by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
+Status: ratified 2027-01-01, amended 2027-01-01 with finishing/adhesive/hotend additions; wiping pads moved to spares drawer; dimensions read as unpacked part sizes (custom Babo inserts) by the Architect's word, from the Pocket Forge session. GitHub is canonical. Drawer grid: 30 / 60 / 90 mm heights in dual, mono, and slot configurations. Ordered by most likely to use.
 
 ## 1. Spare-part dimensions (driving the drawer heights)
 
-Dimensions are packaging sizes from authorized reseller listings (3D Printer Gear) and Bambu Lab store/wikis.
+Dimensions are treated as **unpacked part dimensions** (not packaging): the tower uses custom Babo inserts cut to each part, so drawer heights are budgeted from the part itself in its flattest stable orientation. Published figures below are reseller packaging sizes and overstate the part; inserts absorb the difference.
 
 | Part | SKU | Packaging (L × W × H) | Drawer class |
 |---|---|---|---|
@@ -34,17 +34,16 @@ Dimensions are packaging sizes from authorized reseller listings (3D Printer Gea
 1. **H2 printer stacker (H2D / H2C)**
 2. **30 mono** — consumables: silicone socks, filament cutters, flow blockers, nozzle cleaning sponges, PTFE tubes
 3. **30 slot** — spare hotends: Bambu Hotend H2/P2S (standard flow) + H2C Induction Hotend right (both 60 × 60 × 30 mm, one per slot)
-4. **60 mono** — nozzle wiping pads
-5. **60 dual** — Cooling Fan for Hotend + MC Board Fan (both 105 × 55 × 33 mm, one per side)
-6. **60 mono** — Part Cooling Fan (137 × 100 × 56 mm)
-7. **60 mono** — Hotend Heating Assembly (right side)
-8. **60 mono** — Glue Stick for Build Plate (105 × 55 × 33 mm)
-9. **60 mono** — Mag-Alloy Scraper (200 × 88 × 40 mm, lies flat)
-10. **90 mono** — Induction Heating Assembly, right (verify actual height on arrival; re-slot if under 90)
-11. **90 mono** — Chamber Heat Circulation Fan
-12. **90 mono** — Air Filter (stored flat)
-13. **90 mono** — Liquid Glue for Build Plate (bottle; verify on arrival)
-14. **90 mono** — Print Finishing Kit (tool-kit box; verify on arrival)
+4. **60 dual** — Cooling Fan for Hotend + MC Board Fan (both 105 × 55 × 33 mm, one per side)
+5. **60 mono** — Part Cooling Fan (137 × 100 × 56 mm)
+6. **60 dual** — Hotend Heating Assembly (right) + nozzle wiping pads (spares drawer)
+7. **60 mono** — Glue Stick for Build Plate (105 × 55 × 33 mm)
+8. **60 mono** — Mag-Alloy Scraper (200 × 88 × 40 mm, lies flat)
+9. **90 mono** — Induction Heating Assembly, right (verify actual height on arrival; re-slot if under 90)
+10. **90 mono** — Chamber Heat Circulation Fan
+11. **90 mono** — Air Filter (stored flat)
+12. **90 mono** — Liquid Glue for Build Plate (bottle; verify on arrival)
+13. **90 mono** — Print Finishing Kit (tool-kit box; verify on arrival)
 
 ## 3. Notes
 
